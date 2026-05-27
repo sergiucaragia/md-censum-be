@@ -1,4 +1,4 @@
-# my-app-backend
+# md-censum-be
 
 Backend REST API per la gestione utenti, costruito con Node.js + Express + PostgreSQL e containerizzato con Docker.
 
