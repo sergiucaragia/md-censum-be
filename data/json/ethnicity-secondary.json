@@ -1,0 +1,7818 @@
+[
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "A",
+    "second_ethnicity": "B",
+    "persons": 1,
+    "percent": 2
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "A",
+    "second_ethnicity": "B",
+    "persons": 3,
+    "percent": 4
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1698470,
+    "percent": 70.5
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 462407,
+    "percent": 64.21
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Român",
+    "persons": 137234,
+    "percent": 5.7
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Român",
+    "persons": 54285,
+    "percent": 7.54
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ucrainean",
+    "persons": 3020,
+    "percent": 0.13
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1185,
+    "percent": 0.16
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Rus",
+    "persons": 5790,
+    "percent": 0.24
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Rus",
+    "persons": 2248,
+    "percent": 0.31
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Găgăuz",
+    "persons": 389,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Găgăuz",
+    "persons": 159,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Bulgar",
+    "persons": 929,
+    "percent": 0.04
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Bulgar",
+    "persons": 558,
+    "percent": 0.08
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 653,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 55,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Evreu",
+    "persons": 123,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Evreu",
+    "persons": 74,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "German / Neamț",
+    "persons": 102,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "German / Neamț",
+    "persons": 62,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Polonez",
+    "persons": 75,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Polonez",
+    "persons": 40,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Belorus",
+    "persons": 83,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Belorus",
+    "persons": 50,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Armean",
+    "persons": 53,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Armean",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Azer",
+    "persons": 32,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Azer",
+    "persons": 17,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Turc",
+    "persons": 191,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Turc",
+    "persons": 106,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Tătar",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Tătar",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Gruzin / Georgian",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Gruzin / Georgian",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Grec",
+    "persons": 50,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Grec",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ceh",
+    "persons": 21,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ceh",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Italian",
+    "persons": 490,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Italian",
+    "persons": 144,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Arab",
+    "persons": 53,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Arab",
+    "persons": 36,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Abhaz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Abhaz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Albanez",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Albanez",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Altaian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "American SUA",
+    "persons": 118,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "American SUA",
+    "persons": 63,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Asirian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Asirian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Austriac",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Avar",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Avar",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Bosniac",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Bureat",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Bureat",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Catalan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Catalan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Cecen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Cecen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Chinez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Chinez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ciuvaș",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Croat",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Croat",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Cubanez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Cubanez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Danez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Englez",
+    "persons": 74,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Englez",
+    "persons": 22,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Estonian",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Estonian",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Evreu din Asia Mijlocie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Evreu din Asia Mijlocie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Evreu din Georgia",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Evreu din Georgia",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Finlandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Finlandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Flamand",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Flamand",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Francez",
+    "persons": 52,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Francez",
+    "persons": 18,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Irlandez",
+    "persons": 36,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Irlandez",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Islandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Islandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Japonez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Japonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Kazah",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Kazah",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Kîrgîz",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Kîrgîz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Kurd",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Kurd",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Leton",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Leton",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Lituanian",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Lituanian",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Mordvin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Mordvin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Norvegian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Norvegian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Olandez",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Olandez",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Osetin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Osetin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Persan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Portughez",
+    "persons": 415,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Portughez",
+    "persons": 123,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Sîrb",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Sîrb",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Slovak",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Spaniol",
+    "persons": 26,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Spaniol",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Suedez",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Suedez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Tadjik",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Tadjik",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Tătar din Crimeea",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Tătar din Crimeea",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Turkmen",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Udmurt",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Udmurt",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ungur / Maghiar",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Ungur / Maghiar",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Uzbek",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Uzbek",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Etniе din Asia de Sud",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Etniе din Asia de Sud",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Etniе din America Latină",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Etniе din America Latină",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Etniе din Africa subsahariană",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Etniе din Africa subsahariană",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 22,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Moldovean",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 169659,
+    "percent": 7.04
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 81447,
+    "percent": 11.31
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Moldovean",
+    "persons": 22608,
+    "percent": 0.94
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Moldovean",
+    "persons": 11025,
+    "percent": 1.53
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Ucrainean",
+    "persons": 222,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Ucrainean",
+    "persons": 127,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Rus",
+    "persons": 258,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Rus",
+    "persons": 152,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Găgăuz",
+    "persons": 18,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Găgăuz",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Bulgar",
+    "persons": 60,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Bulgar",
+    "persons": 43,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Evreu",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Evreu",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "German / Neamț",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "German / Neamț",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Polonez",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Polonez",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Armean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Armean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Turc",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Turc",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Tătar",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Tătar",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Gruzin / Georgian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Grec",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Grec",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Ceh",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Italian",
+    "persons": 76,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Italian",
+    "persons": 40,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Arab",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Arab",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "American SUA",
+    "persons": 36,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "American SUA",
+    "persons": 21,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Austriac",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Bosniac",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Bosniac",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Englez",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Englez",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Estonian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Estonian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Francez",
+    "persons": 19,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Francez",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Indonezian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Irlandez",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Irlandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Kazah",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Kazah",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Koreean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Koreean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Lituanian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Lituanian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Olandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Olandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Osetin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Osetin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Portughez",
+    "persons": 62,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Portughez",
+    "persons": 24,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Rutul",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Spaniol",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Spaniol",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Uigur",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Uigur",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Ungur / Maghiar",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Ungur / Maghiar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Etniе din Africa subsahariană",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Etniе din Africa subsahariană",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Român",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 117396,
+    "percent": 4.87
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 35959,
+    "percent": 4.99
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Moldovean",
+    "persons": 4136,
+    "percent": 0.17
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Moldovean",
+    "persons": 1803,
+    "percent": 0.25
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Român",
+    "persons": 581,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Român",
+    "persons": 253,
+    "percent": 0.04
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Rus",
+    "persons": 1006,
+    "percent": 0.04
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Rus",
+    "persons": 447,
+    "percent": 0.06
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Găgăuz",
+    "persons": 74,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Găgăuz",
+    "persons": 26,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Bulgar",
+    "persons": 109,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Bulgar",
+    "persons": 68,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 95,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 34,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Evreu",
+    "persons": 37,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Evreu",
+    "persons": 32,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "German / Neamț",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "German / Neamț",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Polonez",
+    "persons": 39,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Polonez",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Belorus",
+    "persons": 17,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Belorus",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Armean",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Armean",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Azer",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Azer",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Turc",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Turc",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Tătar",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Grec",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Grec",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Ceh",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Italian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Italian",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "American SUA",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "American SUA",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Chinez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Chinez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Ciuvaș",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Ciuvaș",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Croat",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Croat",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Englez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Englez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Francez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Francez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Irlandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Irlandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Kazah",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Kazah",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Kîrgîz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Kîrgîz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Leton",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Leton",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Lituanian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Portughez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Portughez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Slovak",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Slovak",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Spaniol",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Spaniol",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Tadjik",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Ungur / Maghiar",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Ungur / Maghiar",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Uzbek",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Uzbek",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ucrainean",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 76202,
+    "percent": 3.16
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 39519,
+    "percent": 5.49
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Moldovean",
+    "persons": 3877,
+    "percent": 0.16
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Moldovean",
+    "persons": 2285,
+    "percent": 0.32
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Român",
+    "persons": 299,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Român",
+    "persons": 204,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Ucrainean",
+    "persons": 721,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Ucrainean",
+    "persons": 470,
+    "percent": 0.07
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Găgăuz",
+    "persons": 145,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Găgăuz",
+    "persons": 50,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Bulgar",
+    "persons": 119,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Bulgar",
+    "persons": 67,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Evreu",
+    "persons": 66,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Evreu",
+    "persons": 51,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "German / Neamț",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "German / Neamț",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Polonez",
+    "persons": 41,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Polonez",
+    "persons": 28,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Belorus",
+    "persons": 22,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Belorus",
+    "persons": 19,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Armean",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Armean",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Azer",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Azer",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Turc",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Turc",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Tătar",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Tătar",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Gruzin / Georgian",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Gruzin / Georgian",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Grec",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Grec",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Ceh",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Ceh",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Italian",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Italian",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Arab",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Arab",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Albanez",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Albanez",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "American SUA",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "American SUA",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Bașkir",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Bașkir",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Cecen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Ciuvaș",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Englez",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Englez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Eskimos",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Eskimos",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Finlandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Finlandez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Francez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Francez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Kabardin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Karel",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Karel",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Kazah",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Kazah",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Komi-Permiak",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Koreean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Koreean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Leton",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Leton",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Lezghin",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Lezghin",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Lituanian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Lituanian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Mari",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Mari",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Mongol",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Mordvin",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Mordvin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Tadjik",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Uzbek",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rus",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 95018,
+    "percent": 3.94
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 5120,
+    "percent": 0.71
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Moldovean",
+    "persons": 560,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Moldovean",
+    "persons": 243,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Român",
+    "persons": 109,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Român",
+    "persons": 65,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Ucrainean",
+    "persons": 70,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Ucrainean",
+    "persons": 25,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Rus",
+    "persons": 1132,
+    "percent": 0.05
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Rus",
+    "persons": 71,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Bulgar",
+    "persons": 277,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Bulgar",
+    "persons": 56,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Evreu",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Evreu",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "German / Neamț",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Polonez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Polonez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Belorus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Belorus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Azer",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Turc",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Turc",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Gruzin / Georgian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Grec",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Albanez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "American SUA",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "American SUA",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Bașkir",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Găgăuz",
+    "second_ethnicity": "Estonian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 36787,
+    "percent": 1.53
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 5837,
+    "percent": 0.81
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Moldovean",
+    "persons": 802,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Moldovean",
+    "persons": 421,
+    "percent": 0.06
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Român",
+    "persons": 142,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Român",
+    "persons": 61,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Ucrainean",
+    "persons": 90,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Ucrainean",
+    "persons": 61,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Rus",
+    "persons": 241,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Rus",
+    "persons": 78,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Găgăuz",
+    "persons": 143,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Găgăuz",
+    "persons": 31,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Rom / Țigan",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Evreu",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Evreu",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Polonez",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Polonez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Belorus",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Belorus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Armean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Armean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Azer",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Turc",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Tătar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Arab",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Arab",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "American SUA",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Evreu din Asia Mijlocie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Evreu din Asia Mijlocie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Etniе din America Latină",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bulgar",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8611,
+    "percent": 0.36
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 719,
+    "percent": 0.1
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Moldovean",
+    "persons": 578,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Moldovean",
+    "persons": 29,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Român",
+    "persons": 39,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Român",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Ucrainean",
+    "persons": 78,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Ucrainean",
+    "persons": 24,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Rus",
+    "persons": 28,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Rus",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Găgăuz",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Bulgar",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Bulgar",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Evreu",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Evreu",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "German / Neamț",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Armean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Rom / Țigan",
+    "second_ethnicity": "Uzbek",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1472,
+    "percent": 0.06
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1218,
+    "percent": 0.17
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Moldovean",
+    "persons": 90,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Moldovean",
+    "persons": 73,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Român",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Român",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Ucrainean",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Ucrainean",
+    "persons": 19,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Rus",
+    "persons": 34,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Rus",
+    "persons": 28,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Găgăuz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Polonez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Polonez",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Evreu din Asia Mijlocie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu",
+    "second_ethnicity": "Turkmen",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 689,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 375,
+    "percent": 0.05
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Moldovean",
+    "persons": 48,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Moldovean",
+    "persons": 28,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Român",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Ucrainean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Rus",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Rus",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Găgăuz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Bulgar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "German / Neamț",
+    "second_ethnicity": "Kazah",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1047,
+    "percent": 0.04
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 446,
+    "percent": 0.06
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Moldovean",
+    "persons": 70,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Moldovean",
+    "persons": 40,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Român",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Român",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Ucrainean",
+    "persons": 30,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Ucrainean",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Rus",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Rus",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Găgăuz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Găgăuz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Bulgar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Bulgar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Evreu",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Evreu",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Belorus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Belorus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Tătar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Ciuvaș",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Polonez",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1958,
+    "percent": 0.08
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1177,
+    "percent": 0.16
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Moldovean",
+    "persons": 129,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Moldovean",
+    "persons": 73,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Român",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Român",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Ucrainean",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Ucrainean",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Rus",
+    "persons": 20,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Rus",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Găgăuz",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Bulgar",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Polonez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Polonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Armean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Italian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Italian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Englez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Englez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Finlandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Belorus",
+    "second_ethnicity": "Finlandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 849,
+    "percent": 0.04
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 526,
+    "percent": 0.07
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Moldovean",
+    "persons": 72,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Moldovean",
+    "persons": 42,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Român",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Ucrainean",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Ucrainean",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Rus",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Rus",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Bulgar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Evreu",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Polonez",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Polonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "American SUA",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "American SUA",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Armean",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 622,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 340,
+    "percent": 0.05
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Moldovean",
+    "persons": 51,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Moldovean",
+    "persons": 24,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Român",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Ucrainean",
+    "persons": 21,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Rus",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Găgăuz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Bulgar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Bulgar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Afgan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Azer",
+    "second_ethnicity": "Afgan",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 693,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 379,
+    "percent": 0.05
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Moldovean",
+    "persons": 77,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Moldovean",
+    "persons": 58,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Român",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Român",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Găgăuz",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Polonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Polonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Tătar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Tătar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Kurd",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Olandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turc",
+    "second_ethnicity": "Olandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 371,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 215,
+    "percent": 0.03
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Moldovean",
+    "persons": 25,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Moldovean",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Ucrainean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Ucrainean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Rus",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Rus",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Găgăuz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Bulgar",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "German / Neamț",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Suedez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar",
+    "second_ethnicity": "Suedez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 248,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 166,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Moldovean",
+    "persons": 18,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Moldovean",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Rus",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Găgăuz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Gruzin / Georgian",
+    "second_ethnicity": "Evreu din Georgia",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 216,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 142,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Moldovean",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Moldovean",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Român",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Român",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Rus",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Rus",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Găgăuz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Armean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Grec",
+    "second_ethnicity": "Armean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 180,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 45,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Moldovean",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ceh",
+    "second_ethnicity": "Grec",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 224,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 120,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Moldovean",
+    "persons": 50,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Moldovean",
+    "persons": 31,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Român",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Rus",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Rus",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Italian",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 553,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 459,
+    "percent": 0.06
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Moldovean",
+    "persons": 47,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Moldovean",
+    "persons": 43,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Găgăuz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Evreu",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Evreu",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "German / Neamț",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "German / Neamț",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Arab",
+    "second_ethnicity": "Asirian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Abazin",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Abazin",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Abhaz",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Abhaz",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Adîg",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Adîg",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Adîg",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Afgan",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Afgan",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Afgan",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Agul",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Agul",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Albanez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 46,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Albanez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 27,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Albanez",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Altaian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Altaian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 168,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 123,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Moldovean",
+    "persons": 20,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Moldovean",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "American SUA",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Asirian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Asirian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Asirian",
+    "second_ethnicity": "Moldovean",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Asirian",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Australian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Australian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Austriac",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Austriac",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Austriac",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Austriac",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Avar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Avar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Avar",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Balkar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Balkar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Balkar",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Balkar",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bașkir",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 41,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bașkir",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 17,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bosniac",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bosniac",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bosniac",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bureat",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Bureat",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Bureat",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Cecen",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 30,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Cecen",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 24,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Cecen",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Cecen",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Cecen",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Cerkez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Cerkez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Chinez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 43,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Chinez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 38,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Chinez",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Chinez",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Chinez",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Chinez",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ciukci",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ciukci",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 86,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 52,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ciuvaș",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Croat",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Croat",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Cubanez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Cubanez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Danez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Danez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Darghin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Darghin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 69,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 45,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Moldovean",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Moldovean",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Englez",
+    "second_ethnicity": "Irlandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Eskimos",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Eskimos",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Estonian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 23,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Estonian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Estonian",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Român",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Asia Mijlocie",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Georgia",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 11,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Evreu din Georgia",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Finlandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Finlandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Flamand",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Flamand",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Flamand",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Flamand",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 44,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 31,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Moldovean",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Lituanian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Francez",
+    "second_ethnicity": "Lituanian",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Hakas",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Hakas",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Iakut / Saha",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Iakut / Saha",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Indonezian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Indonezian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Inguș",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Inguș",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Irlandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 21,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Irlandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Irlandez",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Irlandez",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Islandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Islandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Japonez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Japonez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Japonez",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Japonez",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kabardin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kabardin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kalmîk",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kalmîk",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Karaceai",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Karaceai",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Karaim",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Karaim",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Karakalpak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 39,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Karakalpak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Karakalpak",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Karakalpak",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Karel",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Karel",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kazah",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 128,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kazah",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 75,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kazah",
+    "second_ethnicity": "Moldovean",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kazah",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kazah",
+    "second_ethnicity": "Ucrainean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kazah",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kîrgîz",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 29,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kîrgîz",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 17,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kîrgîz",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Komi",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 16,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Komi",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Komi",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Komi-Permiak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Komi-Permiak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 58,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 37,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Rus",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Koreean",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Koriak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kumîk",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kumîk",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kumîk",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kurd",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kurd",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Kurd",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Kurd",
+    "second_ethnicity": "Arab",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Leton",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 60,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Leton",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 41,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Leton",
+    "second_ethnicity": "Polonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Leton",
+    "second_ethnicity": "Polonez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lezghin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 24,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Lezghin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lezghin",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Lezghin",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lezghin",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Lezghin",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 97,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 47,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Moldovean",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Moldovean",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Lituanian",
+    "second_ethnicity": "Altă etnie (naționalitate)",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Macedonean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 6,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Macedonean",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Macedonean",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Maltez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Maltez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mari",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 37,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mari",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 17,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mari",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mari",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mari",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mongol",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mongol",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mongol",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mongol",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mongol",
+    "second_ethnicity": "Tătar",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 41,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 21,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Mordvin",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Nanai",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Neneț",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Nogai",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Norvegian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Norvegian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Olandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Olandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Osetin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 35,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Osetin",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 30,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Persan",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Persan",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Persan",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Persan",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Persan",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Persan",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Portughez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 19,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Portughez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 12,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Portughez",
+    "second_ethnicity": "Moldovean",
+    "persons": 9,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Portughez",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Portughez",
+    "second_ethnicity": "Român",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Saam",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Saam",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Scoțian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Scoțian",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Sîrb",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 22,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Sîrb",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Sîrb",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Sîrb",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Sîrb",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Slovak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Slovak",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Sloven",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Sloven",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Spaniol",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 35,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Spaniol",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 31,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Spaniol",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Suedez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 8,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Suedez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tabasaran",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tabasaran",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tadjik",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 112,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tadjik",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 47,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tadjik",
+    "second_ethnicity": "Moldovean",
+    "persons": 15,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tadjik",
+    "second_ethnicity": "Moldovean",
+    "persons": 10,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tadjik",
+    "second_ethnicity": "Olandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tadjik",
+    "second_ethnicity": "Olandez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Talîș",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar din Crimeea",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar din Crimeea",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tătar din Crimeea",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tătar din Crimeea",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Thailandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Thailandez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 62,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 24,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Moldovean",
+    "persons": 7,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Găgăuz",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Turkmen",
+    "second_ethnicity": "Mordvin",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Tuvin",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Tuvin",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Udmurt",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 48,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Udmurt",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 19,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Udmurt",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Udmurt",
+    "second_ethnicity": "Rus",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Udmurt",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uigur",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Uigur",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ungur / Maghiar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 27,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ungur / Maghiar",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 19,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Ungur / Maghiar",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Ungur / Maghiar",
+    "second_ethnicity": "Moldovean",
+    "persons": 3,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 195,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 85,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Moldovean",
+    "persons": 17,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Moldovean",
+    "persons": 5,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Găgăuz",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Uzbek",
+    "second_ethnicity": "Tadjik",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Vietnamez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 14,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Vietnamez",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 13,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Vietnamez",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Vietnamez",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1204,
+    "percent": 0.05
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1157,
+    "percent": 0.16
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Moldovean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Român",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Român",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Rus",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Englez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Asia de Sud",
+    "second_ethnicity": "Englez",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 33,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 25,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Moldovean",
+    "persons": 2,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Român",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Spaniol",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din America Latină",
+    "second_ethnicity": "Spaniol",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Africa subsahariană",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 116,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Africa subsahariană",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 112,
+    "percent": 0.02
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Africa subsahariană",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Etniе din Africa subsahariană",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Altă etnie",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 83,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Altă etnie",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 54,
+    "percent": 0.01
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Altă etnie (naționalitate)",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Altă etnie (naționalitate)",
+    "second_ethnicity": "Moldovean",
+    "persons": 4,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Altă etnie (naționalitate)",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Altă etnie (naționalitate)",
+    "second_ethnicity": "Ucrainean",
+    "persons": 1,
+    "percent": 0
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "first_ethnicity": "Nu a declarat etnia",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 3448,
+    "percent": 0.14
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "first_ethnicity": "Nu a declarat etnia",
+    "second_ethnicity": "Nu a declarat a 2-a etnie",
+    "persons": 1989,
+    "percent": 0.28
+  }
+]

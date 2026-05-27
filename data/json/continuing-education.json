@@ -1,0 +1,1472 @@
+[
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 2210453,
+    "continuing": 454986
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 135706,
+    "continuing": 135356
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 160014,
+    "continuing": 159498
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 87279,
+    "continuing": 77595
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 116015,
+    "continuing": 58551
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 1711439,
+    "continuing": 23986
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 654432,
+    "continuing": 154993
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 41830,
+    "continuing": 41789
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 45529,
+    "continuing": 45484
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 28115,
+    "continuing": 26352
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 45285,
+    "continuing": 29229
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 493673,
+    "continuing": 12139
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 86457,
+    "continuing": 19378
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 5630,
+    "continuing": 5624
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 6498,
+    "continuing": 6494
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 3898,
+    "continuing": 3621
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 4597,
+    "continuing": 2617
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 65834,
+    "continuing": 1022
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 43838,
+    "continuing": 7159
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2197,
+    "continuing": 2195
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2796,
+    "continuing": 2776
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1506,
+    "continuing": 1250
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1844,
+    "continuing": 688
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 35495,
+    "continuing": 250
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 26122,
+    "continuing": 4315
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1366,
+    "continuing": 1363
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 1689,
+    "continuing": 1676
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 819,
+    "continuing": 695
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1122,
+    "continuing": 436
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 21126,
+    "continuing": 145
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 49847,
+    "continuing": 8715
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2767,
+    "continuing": 2764
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3331,
+    "continuing": 3327
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1707,
+    "continuing": 1499
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2011,
+    "continuing": 801
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 40031,
+    "continuing": 324
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 46909,
+    "continuing": 8133
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2555,
+    "continuing": 2523
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3207,
+    "continuing": 3150
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1736,
+    "continuing": 1498
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1883,
+    "continuing": 687
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 37528,
+    "continuing": 275
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 51552,
+    "continuing": 9637
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3138,
+    "continuing": 3136
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3874,
+    "continuing": 3869
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1793,
+    "continuing": 1528
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2173,
+    "continuing": 781
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 40574,
+    "continuing": 323
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 49241,
+    "continuing": 9182
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2937,
+    "continuing": 2937
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3668,
+    "continuing": 3664
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1778,
+    "continuing": 1560
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1998,
+    "continuing": 755
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 38860,
+    "continuing": 266
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 33074,
+    "continuing": 6136
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2012,
+    "continuing": 1999
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2398,
+    "continuing": 2389
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1116,
+    "continuing": 984
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1387,
+    "continuing": 540
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 26161,
+    "continuing": 224
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 29814,
+    "continuing": 4565
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1484,
+    "continuing": 1389
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 1920,
+    "continuing": 1767
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 945,
+    "continuing": 768
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1237,
+    "continuing": 458
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 24228,
+    "continuing": 183
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 40561,
+    "continuing": 7334
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2208,
+    "continuing": 2180
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2801,
+    "continuing": 2764
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1431,
+    "continuing": 1277
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1774,
+    "continuing": 809
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 32347,
+    "continuing": 304
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 51133,
+    "continuing": 10339
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3375,
+    "continuing": 3368
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 4100,
+    "continuing": 4095
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1960,
+    "continuing": 1629
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2445,
+    "continuing": 906
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 39253,
+    "continuing": 341
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 54446,
+    "continuing": 9671
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3025,
+    "continuing": 2983
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3640,
+    "continuing": 3604
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1791,
+    "continuing": 1610
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2347,
+    "continuing": 1071
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 43643,
+    "continuing": 403
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 53161,
+    "continuing": 10112
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3170,
+    "continuing": 3169
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3825,
+    "continuing": 3817
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2086,
+    "continuing": 1691
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2601,
+    "continuing": 1022
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 41479,
+    "continuing": 413
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 40375,
+    "continuing": 7300
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2458,
+    "continuing": 2456
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2944,
+    "continuing": 2936
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1389,
+    "continuing": 1086
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1671,
+    "continuing": 566
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 31913,
+    "continuing": 256
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 48402,
+    "continuing": 10251
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3170,
+    "continuing": 3168
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3823,
+    "continuing": 3820
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1964,
+    "continuing": 1756
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2357,
+    "continuing": 1069
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 37088,
+    "continuing": 438
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 20112,
+    "continuing": 3851
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1268,
+    "continuing": 1267
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 1467,
+    "continuing": 1467
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 730,
+    "continuing": 644
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 832,
+    "continuing": 323
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 15815,
+    "continuing": 150
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 63804,
+    "continuing": 12068
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3818,
+    "continuing": 3811
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 4702,
+    "continuing": 4689
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2543,
+    "continuing": 2114
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 3070,
+    "continuing": 1018
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 49671,
+    "continuing": 436
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 67831,
+    "continuing": 14763
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 4525,
+    "continuing": 4486
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 5492,
+    "continuing": 5458
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2876,
+    "continuing": 2501
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 3379,
+    "continuing": 1624
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 51559,
+    "continuing": 694
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 33433,
+    "continuing": 6480
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2121,
+    "continuing": 2115
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2527,
+    "continuing": 2523
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1265,
+    "continuing": 1087
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1552,
+    "continuing": 519
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 25968,
+    "continuing": 236
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 72899,
+    "continuing": 14704
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 4595,
+    "continuing": 4593
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 5402,
+    "continuing": 5390
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 3186,
+    "continuing": 2730
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 3498,
+    "continuing": 1451
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 56218,
+    "continuing": 540
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 27968,
+    "continuing": 5081
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1678,
+    "continuing": 1678
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2058,
+    "continuing": 2057
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 963,
+    "continuing": 811
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1115,
+    "continuing": 368
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 22154,
+    "continuing": 167
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 56257,
+    "continuing": 11586
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3530,
+    "continuing": 3527
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 4409,
+    "continuing": 4398
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2232,
+    "continuing": 1911
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2748,
+    "continuing": 1239
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 43338,
+    "continuing": 511
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 23452,
+    "continuing": 4362
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1437,
+    "continuing": 1437
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 1873,
+    "continuing": 1870
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 771,
+    "continuing": 648
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 975,
+    "continuing": 278
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 18396,
+    "continuing": 129
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 38158,
+    "continuing": 6864
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2275,
+    "continuing": 2274
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2873,
+    "continuing": 2870
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1273,
+    "continuing": 1021
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1748,
+    "continuing": 484
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 29989,
+    "continuing": 215
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 69043,
+    "continuing": 14873
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 4570,
+    "continuing": 4566
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 5500,
+    "continuing": 5494
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2984,
+    "continuing": 2602
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 3587,
+    "continuing": 1683
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 52402,
+    "continuing": 528
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 13905,
+    "continuing": 2414
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 684,
+    "continuing": 683
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 933,
+    "continuing": 933
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 538,
+    "continuing": 460
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 528,
+    "continuing": 223
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 11222,
+    "continuing": 115
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 66965,
+    "continuing": 13452
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 4078,
+    "continuing": 4075
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 4878,
+    "continuing": 4873
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2765,
+    "continuing": 2439
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 3337,
+    "continuing": 1463
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 51907,
+    "continuing": 602
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 30489,
+    "continuing": 6043
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1918,
+    "continuing": 1918
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2304,
+    "continuing": 2304
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1273,
+    "continuing": 1091
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1513,
+    "continuing": 526
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 23481,
+    "continuing": 204
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 52842,
+    "continuing": 10237
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 3096,
+    "continuing": 3096
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 3886,
+    "continuing": 3886
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 2098,
+    "continuing": 1836
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 2485,
+    "continuing": 1039
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 41277,
+    "continuing": 380
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 28681,
+    "continuing": 4650
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1562,
+    "continuing": 1562
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 1791,
+    "continuing": 1788
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 884,
+    "continuing": 725
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1144,
+    "continuing": 363
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 23300,
+    "continuing": 212
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 26614,
+    "continuing": 5049
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1618,
+    "continuing": 1618
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2005,
+    "continuing": 1999
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 977,
+    "continuing": 840
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1112,
+    "continuing": 392
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 20902,
+    "continuing": 200
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 39002,
+    "continuing": 7381
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 2390,
+    "continuing": 2389
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 2940,
+    "continuing": 2939
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 1404,
+    "continuing": 1225
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 1720,
+    "continuing": 579
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 30548,
+    "continuing": 249
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "age_group": "total",
+    "total": 24504,
+    "continuing": 4550
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "age_group": "7-10",
+    "total": 1332,
+    "continuing": 1331
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "age_group": "11-15",
+    "total": 1689,
+    "continuing": 1687
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "age_group": "16-18",
+    "total": 875,
+    "continuing": 816
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "age_group": "19-23",
+    "total": 931,
+    "continuing": 479
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "age_group": "24+",
+    "total": 19677,
+    "continuing": 237
+  }
+]

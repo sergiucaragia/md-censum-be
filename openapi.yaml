@@ -1,0 +1,490 @@
+openapi: 3.0.0
+paths:
+  /api/census/geo-units:
+    get:
+      operationId: CensusController_getGeoUnits
+      summary: Toate unitățile geografice
+      parameters: []
+      responses:
+        '200':
+          description: Listă completă
+      tags: &ref_0
+        - Census
+  /api/census/geo-units/{cuatm}:
+    get:
+      operationId: CensusController_getGeoUnit
+      summary: O unitate geografică
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '404':
+          description: Negăsit
+      tags: *ref_0
+  /api/census/population/history:
+    get:
+      operationId: CensusController_getPopulationHistory
+      summary: Evoluție istorică populație (1959–2024) — național
+      parameters: []
+      responses:
+        '200':
+          description: Serii istorice cu M/F din 2024
+      tags: *ref_0
+  /api/census/population/raions:
+    get:
+      operationId: CensusController_getPopulationByRaions
+      summary: Populație pentru toate raioanele și municipiile
+      parameters:
+        - name: year
+          required: false
+          in: query
+          schema:
+            example: 2024
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/population/{cuatm}:
+    get:
+      operationId: CensusController_getPopulationStats
+      summary: Statistici populație pentru o localitate
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '404':
+          description: Date negăsite
+      tags: *ref_0
+  /api/census/density/raions:
+    get:
+      operationId: CensusController_getDensityRaions
+      summary: Densitate populație per raion/municipiu — comparație 2024 vs 2014
+      parameters: []
+      responses:
+        '200':
+          description: Lista cu densitate 2024, 2014, variație % și suprafață
+      tags: *ref_0
+  /api/census/age/{cuatm}:
+    get:
+      operationId: CensusController_getAgeDistribution
+      summary: Distribuție pe vârste (grupe de 5 ani, M/F, urban/rural)
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/marital-status/{cuatm}:
+    get:
+      operationId: CensusController_getMaritalStatus
+      summary: Starea civilă (15+ ani) cu defalcare pe sex
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/ethnicity/secondary/{cuatm}:
+    get:
+      operationId: CensusController_getEthnicitySecondary
+      summary: A doua etnie declarată
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/ethnicity/{cuatm}:
+    get:
+      operationId: CensusController_getEthnicity
+      summary: Componența etnică
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/religion/{cuatm}:
+    get:
+      operationId: CensusController_getReligion
+      summary: Apartenența religioasă
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/language/{cuatm}:
+    get:
+      operationId: CensusController_getLanguage
+      summary: Limbă maternă, vorbită și limbi cunoscute
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/education/{cuatm}:
+    get:
+      operationId: CensusController_getEducation
+      summary: Nivelul de instruire (cu M/F, urban/rural)
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/continuing-education/{cuatm}:
+    get:
+      operationId: CensusController_getContinuingEducation
+      summary: Educație continuă pe grupe de vârstă
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/literacy:
+    get:
+      operationId: CensusController_getLiteracy
+      summary: Alfabetizare (10+ ani) — național
+      parameters:
+        - name: cuatm
+          required: false
+          in: query
+          schema:
+            example: '0000000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/employment/{cuatm}:
+    get:
+      operationId: CensusController_getEmployment
+      summary: Statut pe piața muncii (15+ ani)
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/economic-sectors/{cuatm}:
+    get:
+      operationId: CensusController_getEconomicSectors
+      summary: Sectoare de activitate economică
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/occupation/{cuatm}:
+    get:
+      operationId: CensusController_getOccupation
+      summary: Grupe de ocupații
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/work-location:
+    get:
+      operationId: CensusController_getWorkLocation
+      summary: Localizarea locului de muncă (național + regiuni)
+      parameters:
+        - name: year
+          required: false
+          in: query
+          schema:
+            example: 2024
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/census/birth-place/{cuatm}:
+    get:
+      operationId: CensusController_getBirthPlace
+      summary: Locul nașterii
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: 'Cod CUATM 7 cifre. Național: `0000000`, Mun. Chișinău: `0100000`.'
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_0
+  /api/profile/{cuatm}:
+    get:
+      operationId: ProfileController_getProfile
+      summary: Profil complet localitate
+      description: Returnează toate secțiunile de date pentru o unitate geografică într-un singur apel (16 query-uri în paralel).
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          description: Cod CUATM 7 cifre
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '404':
+          description: cuatm not found
+      tags:
+        - Profile
+  /api/locations/search:
+    get:
+      operationId: LocationsController_search
+      summary: Căutare localitate după denumire (minim 2 caractere)
+      parameters:
+        - name: q
+          required: true
+          in: query
+          schema:
+            example: Soroca
+            type: string
+        - name: type
+          required: false
+          in: query
+          schema:
+            example: raion
+            type: string
+        - name: limit
+          required: false
+          in: query
+          schema:
+            example: 20
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: &ref_1
+        - Locations
+  /api/locations/tree:
+    get:
+      operationId: LocationsController_getTree
+      summary: Arbore ierarhic național → raion → localitate
+      parameters: []
+      responses:
+        '200':
+          description: ''
+      tags: *ref_1
+  /api/locations:
+    get:
+      operationId: LocationsController_getLocations
+      summary: Listă unități geografice
+      parameters:
+        - name: type
+          required: false
+          in: query
+          schema:
+            enum:
+              - national
+              - municipiu
+              - raion
+              - oras
+              - localitate
+            type: string
+      responses:
+        '200':
+          description: ''
+      tags: *ref_1
+  /api/locations/{cuatm}/profile:
+    get:
+      operationId: LocationsController_getLocationProfile
+      summary: Profil complet (alias pentru /api/profile/:cuatm)
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '404':
+          description: cuatm not found
+      tags: *ref_1
+  /api/locations/{cuatm}:
+    get:
+      operationId: LocationsController_getLocation
+      summary: Metadate o unitate geografică
+      parameters:
+        - name: cuatm
+          required: true
+          in: path
+          schema:
+            example: '0100000'
+            type: string
+      responses:
+        '404':
+          description: cuatm not found
+      tags: *ref_1
+  /api/infographics:
+    get:
+      operationId: InfographicsController_listInfographics
+      summary: Catalog infografice disponibile
+      parameters: []
+      responses:
+        '200':
+          description: ''
+      tags: &ref_2
+        - Infographics
+  /api/infographics/{slug}/data:
+    get:
+      operationId: InfographicsController_getInfographicData
+      summary: Date pentru un infografic
+      parameters:
+        - name: slug
+          required: true
+          in: path
+          schema:
+            enum:
+              - population-history
+              - population-pyramid
+              - population-by-region
+              - ethnic-composition
+              - language-distribution
+              - religion-distribution
+              - education-levels
+              - employment-status
+              - economic-sectors
+              - occupation-groups
+            type: string
+        - name: cuatm
+          required: false
+          in: query
+          description: 'Default: `0000000` (național).'
+          schema:
+            example: '0000000'
+            type: string
+      responses:
+        '404':
+          description: Slug negăsit
+      tags: *ref_2
+  /api/infographics/{slug}:
+    get:
+      operationId: InfographicsController_getInfographic
+      summary: Metadate un infografic
+      parameters:
+        - name: slug
+          required: true
+          in: path
+          schema:
+            enum:
+              - population-history
+              - population-pyramid
+              - population-by-region
+              - ethnic-composition
+              - language-distribution
+              - religion-distribution
+              - education-levels
+              - employment-status
+              - economic-sectors
+              - occupation-groups
+            type: string
+      responses:
+        '404':
+          description: Slug negăsit
+      tags: *ref_2
+info:
+  title: Census RPL 2024 — Moldova API
+  description: |-
+    API REST pentru datele Recensământului Populației și Locuințelor 2024 din Republica Moldova.
+
+    **CUATM-uri utile:**
+    - `0000000` — Republica Moldova (național)
+    - `0100000` — Mun. Chișinău
+    - `0200000` — Mun. Bălți
+
+    Folosiți `GET /api/locations` pentru lista completă de CUATM-uri.
+  version: 1.0.0
+  contact: {}
+tags: []
+servers:
+  - url: http://localhost:3000
+    description: Local dev
+components:
+  schemas: {}

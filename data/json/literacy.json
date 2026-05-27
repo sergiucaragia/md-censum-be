@@ -1,0 +1,74 @@
+[
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "total",
+    "total_10plus": 2107363,
+    "literate": 2099777,
+    "illiterate": 7586
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "10-19",
+    "total_10plus": 305993,
+    "literate": 305677,
+    "illiterate": 316
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "20-29",
+    "total_10plus": 219015,
+    "literate": 217931,
+    "illiterate": 1084
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "30-39",
+    "total_10plus": 335638,
+    "literate": 333573,
+    "illiterate": 2065
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "40-49",
+    "total_10plus": 324962,
+    "literate": 323490,
+    "illiterate": 1472
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "50-59",
+    "total_10plus": 302081,
+    "literate": 301151,
+    "illiterate": 930
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "60-69",
+    "total_10plus": 358444,
+    "literate": 357668,
+    "illiterate": 776
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "70-79",
+    "total_10plus": 198811,
+    "literate": 198429,
+    "illiterate": 382
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "age_group": "80+",
+    "total_10plus": 62419,
+    "literate": 61858,
+    "illiterate": 561
+  }
+]

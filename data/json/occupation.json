@@ -1,0 +1,2270 @@
+[
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1338,
+    "percent": 7.152
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2827,
+    "percent": 15.111
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1030,
+    "percent": 5.506
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 641,
+    "percent": 3.426
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2743,
+    "percent": 14.662
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 430,
+    "percent": 2.298
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 3567,
+    "percent": 19.067
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 5884,
+    "percent": 31.452
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3532,
+    "percent": 18.88
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 305,
+    "percent": 6.963
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 697,
+    "percent": 15.913
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 285,
+    "percent": 6.507
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 219,
+    "percent": 5
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 731,
+    "percent": 16.689
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 177,
+    "percent": 4.041
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 719,
+    "percent": 16.416
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 1156,
+    "percent": 26.393
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 586,
+    "percent": 13.379
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 672,
+    "percent": 7.051
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1708,
+    "percent": 17.92
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 826,
+    "percent": 8.666
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 323,
+    "percent": 3.389
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1634,
+    "percent": 17.144
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 580,
+    "percent": 6.085
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1111,
+    "percent": 11.657
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2489,
+    "percent": 26.115
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1517,
+    "percent": 15.916
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1735,
+    "percent": 7.925
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 4045,
+    "percent": 18.475
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1498,
+    "percent": 6.842
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 911,
+    "percent": 4.161
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 3411,
+    "percent": 15.58
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 815,
+    "percent": 3.722
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 2961,
+    "percent": 13.524
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 6264,
+    "percent": 28.611
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3951,
+    "percent": 18.046
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 425,
+    "percent": 5.262
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1448,
+    "percent": 17.927
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 409,
+    "percent": 5.064
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 257,
+    "percent": 3.182
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1160,
+    "percent": 14.362
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 712,
+    "percent": 8.815
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1192,
+    "percent": 14.758
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2406,
+    "percent": 29.788
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1704,
+    "percent": 21.097
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 808,
+    "percent": 7.067
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1784,
+    "percent": 15.604
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 547,
+    "percent": 4.784
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 332,
+    "percent": 2.904
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1853,
+    "percent": 16.207
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 513,
+    "percent": 4.487
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1990,
+    "percent": 17.406
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 3424,
+    "percent": 29.948
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2371,
+    "percent": 20.738
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1008,
+    "percent": 6.299
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2457,
+    "percent": 15.354
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 835,
+    "percent": 5.218
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 511,
+    "percent": 3.193
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2556,
+    "percent": 15.973
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 668,
+    "percent": 4.174
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 2982,
+    "percent": 18.635
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 4841,
+    "percent": 30.252
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3077,
+    "percent": 19.229
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 573,
+    "percent": 6.961
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1272,
+    "percent": 15.454
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 511,
+    "percent": 6.208
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 275,
+    "percent": 3.341
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1329,
+    "percent": 16.146
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 384,
+    "percent": 4.665
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1090,
+    "percent": 13.243
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2626,
+    "percent": 31.904
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1757,
+    "percent": 21.346
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1211,
+    "percent": 6.678
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2788,
+    "percent": 15.374
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1037,
+    "percent": 5.718
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 535,
+    "percent": 2.95
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2618,
+    "percent": 14.436
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 500,
+    "percent": 2.757
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 3656,
+    "percent": 20.16
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 5651,
+    "percent": 31.161
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3547,
+    "percent": 19.559
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 516,
+    "percent": 8.22
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1172,
+    "percent": 18.671
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 484,
+    "percent": 7.711
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 191,
+    "percent": 3.043
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 849,
+    "percent": 13.526
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 414,
+    "percent": 6.596
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 922,
+    "percent": 14.689
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 1664,
+    "percent": 26.509
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1042,
+    "percent": 16.6
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1046,
+    "percent": 7.96
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2385,
+    "percent": 18.151
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 911,
+    "percent": 6.933
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 531,
+    "percent": 4.041
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2063,
+    "percent": 15.7
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 375,
+    "percent": 2.854
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1939,
+    "percent": 14.756
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 3853,
+    "percent": 29.323
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2167,
+    "percent": 16.492
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 356,
+    "percent": 5.531
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 922,
+    "percent": 14.323
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 335,
+    "percent": 5.204
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 164,
+    "percent": 2.548
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1134,
+    "percent": 17.617
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 114,
+    "percent": 1.771
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1499,
+    "percent": 23.287
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 1879,
+    "percent": 29.191
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1256,
+    "percent": 19.512
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1231,
+    "percent": 9.069
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2602,
+    "percent": 19.17
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 912,
+    "percent": 6.719
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 462,
+    "percent": 3.404
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2025,
+    "percent": 14.919
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 505,
+    "percent": 3.721
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1970,
+    "percent": 14.514
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 3737,
+    "percent": 27.533
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2355,
+    "percent": 17.351
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 909,
+    "percent": 5.046
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2458,
+    "percent": 13.646
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 735,
+    "percent": 4.08
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 605,
+    "percent": 3.359
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2306,
+    "percent": 12.802
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 678,
+    "percent": 3.764
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 4684,
+    "percent": 26.003
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 5590,
+    "percent": 31.033
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3378,
+    "percent": 18.753
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 871,
+    "percent": 6.517
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2338,
+    "percent": 17.493
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 836,
+    "percent": 6.255
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 527,
+    "percent": 3.943
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1906,
+    "percent": 14.261
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 425,
+    "percent": 3.18
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 2343,
+    "percent": 17.531
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 4057,
+    "percent": 30.355
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2448,
+    "percent": 18.316
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 665,
+    "percent": 6.739
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1616,
+    "percent": 16.376
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 576,
+    "percent": 5.837
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 327,
+    "percent": 3.314
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1436,
+    "percent": 14.552
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 476,
+    "percent": 4.824
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1816,
+    "percent": 18.403
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2868,
+    "percent": 29.064
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1671,
+    "percent": 16.934
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1172,
+    "percent": 6.845
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2617,
+    "percent": 15.285
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 943,
+    "percent": 5.508
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 568,
+    "percent": 3.318
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2989,
+    "percent": 17.458
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 771,
+    "percent": 4.503
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 3089,
+    "percent": 18.042
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 4761,
+    "percent": 27.808
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3302,
+    "percent": 19.286
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 2046,
+    "percent": 8.132
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 4272,
+    "percent": 16.979
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1313,
+    "percent": 5.218
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 728,
+    "percent": 2.893
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 4158,
+    "percent": 16.526
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 530,
+    "percent": 2.106
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 4824,
+    "percent": 19.173
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 6920,
+    "percent": 27.503
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 4384,
+    "percent": 17.424
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 448,
+    "percent": 6.199
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1200,
+    "percent": 16.604
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 394,
+    "percent": 5.452
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 200,
+    "percent": 2.767
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1224,
+    "percent": 16.936
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 464,
+    "percent": 6.42
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1188,
+    "percent": 16.438
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2006,
+    "percent": 27.757
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1450,
+    "percent": 20.064
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 508,
+    "percent": 6.74
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1398,
+    "percent": 18.548
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 423,
+    "percent": 5.612
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 211,
+    "percent": 2.8
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1258,
+    "percent": 16.691
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 500,
+    "percent": 6.634
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1191,
+    "percent": 15.802
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 1898,
+    "percent": 25.182
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1335,
+    "percent": 17.713
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 518,
+    "percent": 7.731
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1244,
+    "percent": 18.567
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 494,
+    "percent": 7.373
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 339,
+    "percent": 5.06
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1204,
+    "percent": 17.97
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 297,
+    "percent": 4.433
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 661,
+    "percent": 9.866
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 1749,
+    "percent": 26.104
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 961,
+    "percent": 14.343
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1656,
+    "percent": 7.118
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 4150,
+    "percent": 17.837
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1233,
+    "percent": 5.3
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 840,
+    "percent": 3.61
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 3539,
+    "percent": 15.211
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 646,
+    "percent": 2.777
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 4731,
+    "percent": 20.334
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 6227,
+    "percent": 26.764
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3892,
+    "percent": 16.728
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 692,
+    "percent": 7.877
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1464,
+    "percent": 16.665
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 555,
+    "percent": 6.318
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 312,
+    "percent": 3.552
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1408,
+    "percent": 16.027
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 243,
+    "percent": 2.766
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1823,
+    "percent": 20.751
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2261,
+    "percent": 25.737
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1341,
+    "percent": 15.265
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 781,
+    "percent": 7.241
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2175,
+    "percent": 20.165
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 707,
+    "percent": 6.555
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 445,
+    "percent": 4.126
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1564,
+    "percent": 14.5
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 399,
+    "percent": 3.699
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1611,
+    "percent": 14.936
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2996,
+    "percent": 27.777
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1671,
+    "percent": 15.492
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 667,
+    "percent": 5.008
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2225,
+    "percent": 16.707
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 651,
+    "percent": 4.888
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 455,
+    "percent": 3.416
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1938,
+    "percent": 14.552
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 396,
+    "percent": 2.973
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 3126,
+    "percent": 23.472
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 3794,
+    "percent": 28.488
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2294,
+    "percent": 17.225
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1255,
+    "percent": 8.269
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 2730,
+    "percent": 17.987
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1138,
+    "percent": 7.498
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 511,
+    "percent": 3.367
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 2627,
+    "percent": 17.308
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 476,
+    "percent": 3.136
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 2640,
+    "percent": 17.394
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 3731,
+    "percent": 24.582
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2231,
+    "percent": 14.699
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1364,
+    "percent": 6.496
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 3379,
+    "percent": 16.093
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1097,
+    "percent": 5.225
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 726,
+    "percent": 3.458
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 3200,
+    "percent": 15.24
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 508,
+    "percent": 2.419
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 4180,
+    "percent": 19.908
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 6327,
+    "percent": 30.133
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 4192,
+    "percent": 19.965
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 402,
+    "percent": 6.722
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1090,
+    "percent": 18.227
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 375,
+    "percent": 6.271
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 210,
+    "percent": 3.512
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 916,
+    "percent": 15.318
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 194,
+    "percent": 3.244
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1055,
+    "percent": 17.642
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 1707,
+    "percent": 28.545
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1100,
+    "percent": 18.395
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 654,
+    "percent": 5.495
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1783,
+    "percent": 14.981
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 653,
+    "percent": 5.486
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 359,
+    "percent": 3.016
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1828,
+    "percent": 15.359
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 700,
+    "percent": 5.881
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 1979,
+    "percent": 16.627
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 3818,
+    "percent": 32.079
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 2703,
+    "percent": 22.71
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 564,
+    "percent": 7.748
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1397,
+    "percent": 19.192
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 541,
+    "percent": 7.432
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 258,
+    "percent": 3.544
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1041,
+    "percent": 14.301
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 260,
+    "percent": 3.572
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 932,
+    "percent": 12.804
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2274,
+    "percent": 31.241
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1337,
+    "percent": 18.368
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 599,
+    "percent": 6.026
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 1540,
+    "percent": 15.491
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 544,
+    "percent": 5.472
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 269,
+    "percent": 2.706
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 1461,
+    "percent": 14.697
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 490,
+    "percent": 4.929
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 2307,
+    "percent": 23.207
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 2653,
+    "percent": 26.687
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 1848,
+    "percent": 18.59
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 1449,
+    "percent": 6.598
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 3534,
+    "percent": 16.092
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 1185,
+    "percent": 5.396
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 855,
+    "percent": 3.893
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 3325,
+    "percent": 15.14
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 615,
+    "percent": 2.8
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 6055,
+    "percent": 27.572
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 4841,
+    "percent": 22.044
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3221,
+    "percent": 14.667
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 2133,
+    "percent": 7.499
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 5494,
+    "percent": 19.316
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 2057,
+    "percent": 7.232
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 1180,
+    "percent": 4.149
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 5171,
+    "percent": 18.18
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 556,
+    "percent": 1.955
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 4161,
+    "percent": 14.629
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 7477,
+    "percent": 26.288
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 4208,
+    "percent": 14.795
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 86972,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 173234,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 54531,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 32370,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 113724,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 16994,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 119119,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 176093,
+    "percent": null
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 103564,
+    "percent": null
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 52352,
+    "percent": 16.971
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 91245,
+    "percent": 29.579
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 25509,
+    "percent": 8.269
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 15191,
+    "percent": 4.924
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 39206,
+    "percent": 12.709
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 1041,
+    "percent": 0.337
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 33700,
+    "percent": 10.924
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 45416,
+    "percent": 14.722
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 22561,
+    "percent": 7.314
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Legislatori și conducători",
+    "persons": 4043,
+    "percent": 11.386
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Specialiști în diverse domenii",
+    "persons": 7778,
+    "percent": 21.904
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Tehnicieni și specialiști nivel mediu",
+    "persons": 2952,
+    "percent": 8.313
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Funcționari administrativi",
+    "persons": 1902,
+    "percent": 5.356
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Lucrători servicii și comerț",
+    "persons": 5913,
+    "percent": 16.652
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Lucrători calificați agricultură",
+    "persons": 142,
+    "percent": 0.4
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Muncitori calificați și asimilați",
+    "persons": 5425,
+    "percent": 15.278
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Alte categorii de ocupații",
+    "persons": 6848,
+    "percent": 19.285
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "occupation_group": "Muncitori necalificați",
+    "persons": 3174,
+    "percent": 8.939
+  }
+]

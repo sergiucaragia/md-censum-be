@@ -1,0 +1,1766 @@
+[
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 59587,
+    "percent": 7.61
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 114164,
+    "percent": 14.59
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 77618,
+    "percent": 9.92
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 136082,
+    "percent": 17.39
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 84989,
+    "percent": 10.86
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 200676,
+    "percent": 25.64
+  },
+  {
+    "cuatm": "0000000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 99921,
+    "percent": 12.77
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 4397,
+    "percent": 1.43
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 40718,
+    "percent": 13.2
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 20901,
+    "percent": 6.78
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 64025,
+    "percent": 20.75
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 49497,
+    "percent": 16.05
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 66809,
+    "percent": 21.66
+  },
+  {
+    "cuatm": "0100000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 57313,
+    "percent": 18.58
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 593,
+    "percent": 1.67
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 7969,
+    "percent": 22.44
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2214,
+    "percent": 6.24
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 8524,
+    "percent": 24.01
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 3421,
+    "percent": 9.63
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 8377,
+    "percent": 23.59
+  },
+  {
+    "cuatm": "0300000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 3905,
+    "percent": 11
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1708,
+    "percent": 17.92
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 777,
+    "percent": 8.15
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 751,
+    "percent": 7.88
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1462,
+    "percent": 15.34
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 631,
+    "percent": 6.62
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3157,
+    "percent": 33.12
+  },
+  {
+    "cuatm": "1400000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 857,
+    "percent": 8.99
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1162,
+    "percent": 18.51
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 906,
+    "percent": 14.43
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 438,
+    "percent": 6.98
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 787,
+    "percent": 12.54
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 432,
+    "percent": 6.88
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 1995,
+    "percent": 31.78
+  },
+  {
+    "cuatm": "3400000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 492,
+    "percent": 7.84
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1744,
+    "percent": 13.27
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1955,
+    "percent": 14.88
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1260,
+    "percent": 9.59
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2066,
+    "percent": 15.72
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1066,
+    "percent": 8.11
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3902,
+    "percent": 29.7
+  },
+  {
+    "cuatm": "3600000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1110,
+    "percent": 8.45
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1976,
+    "percent": 14.56
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1955,
+    "percent": 14.4
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1334,
+    "percent": 9.83
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2181,
+    "percent": 16.07
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 777,
+    "percent": 5.72
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3936,
+    "percent": 29
+  },
+  {
+    "cuatm": "4100000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1285,
+    "percent": 9.47
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2439,
+    "percent": 13.54
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3809,
+    "percent": 21.15
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 3122,
+    "percent": 17.33
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2106,
+    "percent": 11.69
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 999,
+    "percent": 5.55
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 4164,
+    "percent": 23.12
+  },
+  {
+    "cuatm": "4300000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1326,
+    "percent": 7.36
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1773,
+    "percent": 13.27
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 2377,
+    "percent": 17.79
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1437,
+    "percent": 10.75
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1685,
+    "percent": 12.61
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 936,
+    "percent": 7
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 4041,
+    "percent": 30.24
+  },
+  {
+    "cuatm": "4500000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1054,
+    "percent": 7.89
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1714,
+    "percent": 17.37
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1509,
+    "percent": 15.29
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1211,
+    "percent": 12.27
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1245,
+    "percent": 12.62
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 552,
+    "percent": 5.59
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2737,
+    "percent": 27.74
+  },
+  {
+    "cuatm": "4800000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 812,
+    "percent": 8.23
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1020,
+    "percent": 15.22
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 723,
+    "percent": 10.79
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 421,
+    "percent": 6.28
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 924,
+    "percent": 13.79
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 707,
+    "percent": 10.55
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2067,
+    "percent": 30.85
+  },
+  {
+    "cuatm": "6200000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 644,
+    "percent": 9.61
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1446,
+    "percent": 13.41
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1982,
+    "percent": 18.38
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 844,
+    "percent": 7.82
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1345,
+    "percent": 12.47
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 707,
+    "percent": 6.55
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3495,
+    "percent": 32.4
+  },
+  {
+    "cuatm": "7100000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 859,
+    "percent": 7.96
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1444,
+    "percent": 10.84
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 2338,
+    "percent": 17.56
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2167,
+    "percent": 16.27
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1769,
+    "percent": 13.28
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 691,
+    "percent": 5.19
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3876,
+    "percent": 29.1
+  },
+  {
+    "cuatm": "7400000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 967,
+    "percent": 7.26
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1731,
+    "percent": 11.4
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3132,
+    "percent": 20.64
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1150,
+    "percent": 7.58
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2105,
+    "percent": 13.87
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 820,
+    "percent": 5.4
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 4956,
+    "percent": 32.65
+  },
+  {
+    "cuatm": "7800000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1214,
+    "percent": 8
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2312,
+    "percent": 12.36
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3490,
+    "percent": 18.66
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2177,
+    "percent": 11.64
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2892,
+    "percent": 15.46
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1798,
+    "percent": 9.61
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 4079,
+    "percent": 21.8
+  },
+  {
+    "cuatm": "1000000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1712,
+    "percent": 9.15
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1212,
+    "percent": 10.6
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1710,
+    "percent": 14.96
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1407,
+    "percent": 12.31
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1712,
+    "percent": 14.97
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 835,
+    "percent": 7.3
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3263,
+    "percent": 28.54
+  },
+  {
+    "cuatm": "2500000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1112,
+    "percent": 9.73
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1820,
+    "percent": 10.04
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 2869,
+    "percent": 15.82
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2707,
+    "percent": 14.93
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2669,
+    "percent": 14.72
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1575,
+    "percent": 8.68
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 4504,
+    "percent": 24.84
+  },
+  {
+    "cuatm": "3100000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1852,
+    "percent": 10.21
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 575,
+    "percent": 8.93
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1034,
+    "percent": 16.06
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 992,
+    "percent": 15.41
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 916,
+    "percent": 14.23
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 354,
+    "percent": 5.5
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2049,
+    "percent": 31.83
+  },
+  {
+    "cuatm": "3800000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 483,
+    "percent": 7.5
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2426,
+    "percent": 14.17
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1628,
+    "percent": 9.51
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2414,
+    "percent": 14.1
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2629,
+    "percent": 15.36
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1165,
+    "percent": 6.8
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 5092,
+    "percent": 29.74
+  },
+  {
+    "cuatm": "5300000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1556,
+    "percent": 9.09
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1711,
+    "percent": 6.8
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3204,
+    "percent": 12.73
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 3738,
+    "percent": 14.86
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 3873,
+    "percent": 15.39
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 2661,
+    "percent": 10.58
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 6699,
+    "percent": 26.62
+  },
+  {
+    "cuatm": "5500000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 2905,
+    "percent": 11.55
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1016,
+    "percent": 13.48
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 756,
+    "percent": 10.03
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 881,
+    "percent": 11.69
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1004,
+    "percent": 13.32
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 487,
+    "percent": 6.46
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2622,
+    "percent": 34.79
+  },
+  {
+    "cuatm": "6000000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 621,
+    "percent": 8.24
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2018,
+    "percent": 8.67
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 4193,
+    "percent": 18.02
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 3369,
+    "percent": 14.48
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 3877,
+    "percent": 16.66
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1561,
+    "percent": 6.71
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 5982,
+    "percent": 25.71
+  },
+  {
+    "cuatm": "6400000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 2022,
+    "percent": 8.69
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 753,
+    "percent": 8.57
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1803,
+    "percent": 20.52
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1051,
+    "percent": 11.96
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1220,
+    "percent": 13.89
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 598,
+    "percent": 6.81
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2583,
+    "percent": 29.4
+  },
+  {
+    "cuatm": "6700000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 750,
+    "percent": 8.54
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1710,
+    "percent": 8.14
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3261,
+    "percent": 15.53
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 3010,
+    "percent": 14.34
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 3214,
+    "percent": 15.31
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1999,
+    "percent": 9.52
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 5364,
+    "percent": 25.55
+  },
+  {
+    "cuatm": "8000000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 2223,
+    "percent": 10.59
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 931,
+    "percent": 15.57
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 867,
+    "percent": 14.5
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 575,
+    "percent": 9.62
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 731,
+    "percent": 12.22
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 444,
+    "percent": 7.42
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2022,
+    "percent": 33.81
+  },
+  {
+    "cuatm": "8300000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 379,
+    "percent": 6.34
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1365,
+    "percent": 13.73
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1049,
+    "percent": 10.55
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1930,
+    "percent": 19.41
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1267,
+    "percent": 12.75
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 529,
+    "percent": 5.32
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2907,
+    "percent": 29.24
+  },
+  {
+    "cuatm": "8900000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 816,
+    "percent": 8.21
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1701,
+    "percent": 7.75
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3506,
+    "percent": 15.96
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 4152,
+    "percent": 18.91
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2908,
+    "percent": 13.24
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1667,
+    "percent": 7.59
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 5872,
+    "percent": 26.74
+  },
+  {
+    "cuatm": "9200000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 2053,
+    "percent": 9.35
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 466,
+    "percent": 10.64
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 475,
+    "percent": 10.84
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 386,
+    "percent": 8.81
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 536,
+    "percent": 12.24
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 943,
+    "percent": 21.53
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 1261,
+    "percent": 28.79
+  },
+  {
+    "cuatm": "1200000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 222,
+    "percent": 5.07
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2876,
+    "percent": 13.14
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 3206,
+    "percent": 14.64
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1838,
+    "percent": 8.39
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 3503,
+    "percent": 16
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1549,
+    "percent": 7.07
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 6597,
+    "percent": 30.13
+  },
+  {
+    "cuatm": "1700000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 2071,
+    "percent": 9.46
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1758,
+    "percent": 21.77
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 658,
+    "percent": 8.15
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 930,
+    "percent": 11.51
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 848,
+    "percent": 10.5
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 418,
+    "percent": 5.18
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2773,
+    "percent": 34.33
+  },
+  {
+    "cuatm": "2100000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 624,
+    "percent": 7.73
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2407,
+    "percent": 15.04
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 2002,
+    "percent": 12.51
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2305,
+    "percent": 14.4
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 2235,
+    "percent": 13.97
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 1241,
+    "percent": 7.76
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 4367,
+    "percent": 27.29
+  },
+  {
+    "cuatm": "2700000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 1301,
+    "percent": 8.13
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1494,
+    "percent": 18.15
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 750,
+    "percent": 9.11
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 961,
+    "percent": 11.68
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1303,
+    "percent": 15.83
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 481,
+    "percent": 5.84
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2372,
+    "percent": 28.82
+  },
+  {
+    "cuatm": "2900000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 699,
+    "percent": 8.49
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1230,
+    "percent": 17.02
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 472,
+    "percent": 6.53
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1076,
+    "percent": 14.89
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 961,
+    "percent": 13.3
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 398,
+    "percent": 5.51
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2379,
+    "percent": 32.92
+  },
+  {
+    "cuatm": "5700000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 608,
+    "percent": 8.41
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2606,
+    "percent": 21.9
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1188,
+    "percent": 9.98
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 1680,
+    "percent": 14.12
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 1351,
+    "percent": 11.35
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 533,
+    "percent": 4.48
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 3593,
+    "percent": 30.19
+  },
+  {
+    "cuatm": "8500000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 823,
+    "percent": 6.91
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 1126,
+    "percent": 15.47
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 1554,
+    "percent": 21.35
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 375,
+    "percent": 5.15
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 891,
+    "percent": 12.24
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 457,
+    "percent": 6.28
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 2385,
+    "percent": 32.77
+  },
+  {
+    "cuatm": "8700000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 479,
+    "percent": 6.58
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Agricultură, silvicultură și pescuit",
+    "count": 2927,
+    "percent": 10.29
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Industrie",
+    "count": 4339,
+    "percent": 15.26
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Construcții",
+    "count": 2414,
+    "percent": 8.49
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Comerț și alimentație publică",
+    "count": 5318,
+    "percent": 18.7
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Transport, depozitare, IT și comunicații",
+    "count": 2060,
+    "percent": 7.24
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Administrație, educație și sănătate",
+    "count": 8399,
+    "percent": 29.53
+  },
+  {
+    "cuatm": "9600000",
+    "year": 2024,
+    "sector": "Alte activități",
+    "count": 2772,
+    "percent": 9.75
+  }
+]

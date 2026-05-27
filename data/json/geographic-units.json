@@ -1,0 +1,6567 @@
+[
+  {
+    "cuatm": "0000000",
+    "name": "Republica Moldova",
+    "type": "national",
+    "parent_cuatm": null
+  },
+  {
+    "cuatm": "0100000",
+    "name": "Mun. Chișinău",
+    "type": "municipiu",
+    "parent_cuatm": null,
+    "area_km2": 571.6414
+  },
+  {
+    "cuatm": "0101000",
+    "name": "or. Chișinău",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0110000",
+    "name": "Botanica",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0120000",
+    "name": "Buiucani",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0130000",
+    "name": "Centru",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0140000",
+    "name": "Ciocana",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0150000",
+    "name": "Rîșcani",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0111000",
+    "name": "or. Sîngera",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0121000",
+    "name": "or. Durlești",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0122000",
+    "name": "or. Vatra",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0131000",
+    "name": "or. Codru",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0141000",
+    "name": "or. Vadul lui Vodă",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0151000",
+    "name": "or. Cricova",
+    "type": "oras",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0112000",
+    "name": "Băcioi",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0123000",
+    "name": "Condriţa",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0125000",
+    "name": "Ghidighici",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0126000",
+    "name": "Truşeni",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0142000",
+    "name": "Bubuieci",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0143000",
+    "name": "Budeşti",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0144000",
+    "name": "Coloniţa",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0145000",
+    "name": "Cruzeşti",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0146000",
+    "name": "Tohatin",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0152000",
+    "name": "Ciorescu",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0153000",
+    "name": "Grătieşti",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0154000",
+    "name": "Stăuceni",
+    "type": "localitate",
+    "parent_cuatm": "0100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0300000",
+    "name": "Mun. Bălți",
+    "type": "municipiu",
+    "parent_cuatm": null,
+    "area_km2": 77.6023
+  },
+  {
+    "cuatm": "0301000",
+    "name": "or. Bălți",
+    "type": "oras",
+    "parent_cuatm": "0300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0310000",
+    "name": "Elizaveta",
+    "type": "localitate",
+    "parent_cuatm": "0300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "0311000",
+    "name": "Sadovoe",
+    "type": "localitate",
+    "parent_cuatm": "0300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1400000",
+    "name": "Raionul Briceni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 814.4423
+  },
+  {
+    "cuatm": "1401000",
+    "name": "or. Briceni",
+    "type": "oras",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1402000",
+    "name": "or. Lipcani",
+    "type": "oras",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1410000",
+    "name": "Balasinești",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1411000",
+    "name": "Beleavinți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1412000",
+    "name": "Bălcăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1413000",
+    "name": "Berlinți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1414000",
+    "name": "Bogdănești",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1415000",
+    "name": "Bulboaca",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1416000",
+    "name": "Caracușenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1417000",
+    "name": "Colicăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1418000",
+    "name": "Corjeuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1419000",
+    "name": "Coteala",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1420000",
+    "name": "Cotiujeni",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1421000",
+    "name": "Criva",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1422000",
+    "name": "Drepcăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1423000",
+    "name": "Grimăncăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1424000",
+    "name": "Halahora de Sus",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1425000",
+    "name": "Hlina",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1426000",
+    "name": "Larga",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1427000",
+    "name": "Mărcăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1428000",
+    "name": "Medveja",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1429000",
+    "name": "Mihăileni",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1430000",
+    "name": "Pererita",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1431000",
+    "name": "Slobozia-Șirăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1432000",
+    "name": "Șirăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1433000",
+    "name": "Tabani",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1434000",
+    "name": "Tețcani",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1435000",
+    "name": "Trebisăuți",
+    "type": "localitate",
+    "parent_cuatm": "1400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3400000",
+    "name": "Raionul Dondușeni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 644.1248
+  },
+  {
+    "cuatm": "3401000",
+    "name": "or. Dondușeni",
+    "type": "oras",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3410000",
+    "name": "Arionești",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3411000",
+    "name": "Baraboi",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3412000",
+    "name": "Briceni",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3413000",
+    "name": "Cernoleuca",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3414000",
+    "name": "Climăuți",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3415000",
+    "name": "Corbu",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3416000",
+    "name": "Crișcăuți",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3417000",
+    "name": "Dondușeni",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3417100",
+    "name": "Elizavetovca",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3418000",
+    "name": "Frasin",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3419000",
+    "name": "Horodiște",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3420000",
+    "name": "Moșana",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3421000",
+    "name": "Pivniceni",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3422000",
+    "name": "Plop",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3423000",
+    "name": "Pocrovca",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3424000",
+    "name": "Rediul Mare",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3425000",
+    "name": "Scăieni",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3426000",
+    "name": "Sudarca",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3427000",
+    "name": "Teleșeuca",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3428000",
+    "name": "Tîrnova",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3429000",
+    "name": "Țaul",
+    "type": "localitate",
+    "parent_cuatm": "3400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3600000",
+    "name": "Raionul Drochia",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 999.9147
+  },
+  {
+    "cuatm": "3601000",
+    "name": "or. Drochia",
+    "type": "oras",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3610000",
+    "name": "Antoneuca",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3611000",
+    "name": "Baroncea",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3612000",
+    "name": "Chetrosu",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3613000",
+    "name": "Cotova",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3614000",
+    "name": "Dominteni",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3615000",
+    "name": "Drochia",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3616000",
+    "name": "Gribova",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3617000",
+    "name": "Fîntînița",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3618000",
+    "name": "Hăsnășenii Mari",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3619000",
+    "name": "Hăsnășenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3620000",
+    "name": "Maramonovca",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3621000",
+    "name": "Miciurin",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3622000",
+    "name": "Mîndîc",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3623000",
+    "name": "Moara de Piatră",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3624000",
+    "name": "Nicoreni",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3625000",
+    "name": "Ochiul Alb",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3626000",
+    "name": "Palanca",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3627000",
+    "name": "Pelinia",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3628000",
+    "name": "Pervomaiscoe",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3629000",
+    "name": "Petreni",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3630000",
+    "name": "Popeștii de Jos",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3631000",
+    "name": "Popeștii de Sus",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3632000",
+    "name": "Sofia",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3633000",
+    "name": "Șalvirii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3634000",
+    "name": "Șuri",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3635000",
+    "name": "Țarigrad",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3636000",
+    "name": "Zgurița",
+    "type": "localitate",
+    "parent_cuatm": "3600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4100000",
+    "name": "Raionul Edineț",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 932.9164
+  },
+  {
+    "cuatm": "4101000",
+    "name": "or. Edineț",
+    "type": "oras",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4102000",
+    "name": "or. Cupcini",
+    "type": "oras",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4111000",
+    "name": "Alexeevca",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4112000",
+    "name": "Bădragii Noi",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4113000",
+    "name": "Bădragii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4114000",
+    "name": "Bleșteni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4115000",
+    "name": "Brătușeni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4116000",
+    "name": "Brînzeni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4117000",
+    "name": "Burlănești",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4118000",
+    "name": "Cepeleuți",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4119000",
+    "name": "Chetroșica Nouă",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4119100",
+    "name": "Constantinovca",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4120000",
+    "name": "Corpaci",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4121000",
+    "name": "Cuconeștii Noi",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4122000",
+    "name": "Fetești",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4123000",
+    "name": "Gașpar",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4124000",
+    "name": "Goleni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4125000",
+    "name": "Gordinești",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4127000",
+    "name": "Hancăuți",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4128000",
+    "name": "Hincăuți",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4129000",
+    "name": "Hlinaia",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4130000",
+    "name": "Lopatnic",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4131000",
+    "name": "Parcova",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4132000",
+    "name": "Rotunda",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4133000",
+    "name": "Ruseni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4134000",
+    "name": "Stolniceni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4135000",
+    "name": "Șofrîncani",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4136000",
+    "name": "Terebna",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4137000",
+    "name": "Tîrnova",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4138000",
+    "name": "Trinca",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4140000",
+    "name": "Viișoara",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4141000",
+    "name": "Zăbriceni",
+    "type": "localitate",
+    "parent_cuatm": "4100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4300000",
+    "name": "Raionul Fălești",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1072.5957
+  },
+  {
+    "cuatm": "4301000",
+    "name": "or. Fălești",
+    "type": "oras",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4310000",
+    "name": "Albinețul Vechi",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4311000",
+    "name": "Bocani",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4312000",
+    "name": "Catranîc",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4313000",
+    "name": "Călinești",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4314000",
+    "name": "Călugăr",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4314100",
+    "name": "Chetriș",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4315000",
+    "name": "Ciolacu Nou",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4316000",
+    "name": "Egorovca",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4317000",
+    "name": "Făleștii Noi",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4318000",
+    "name": "Glinjeni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4319000",
+    "name": "Hiliuți",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4319100",
+    "name": "Hîncești",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4320000",
+    "name": "Horești",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4321000",
+    "name": "Ilenuța",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4322000",
+    "name": "Ișcălău",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4323000",
+    "name": "Izvoare",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4324000",
+    "name": "Logofteni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4325000",
+    "name": "Mărăndeni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4326000",
+    "name": "Musteața",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4327000",
+    "name": "Natalievca",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4328000",
+    "name": "Năvîrneț",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4329000",
+    "name": "Obreja Veche",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4330000",
+    "name": "Pietrosu",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4331000",
+    "name": "Pînzăreni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4332000",
+    "name": "Pîrlița",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4333000",
+    "name": "Pompa",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4334000",
+    "name": "Pruteni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4335000",
+    "name": "Răuțel",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4336000",
+    "name": "Risipeni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4337000",
+    "name": "Sărata Veche",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4338000",
+    "name": "Scumpia",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4339000",
+    "name": "Taxobeni",
+    "type": "localitate",
+    "parent_cuatm": "4300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4500000",
+    "name": "Raionul Florești",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1108.1904
+  },
+  {
+    "cuatm": "4501000",
+    "name": "or. Florești",
+    "type": "oras",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4502000",
+    "name": "or. Ghindești",
+    "type": "oras",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4503000",
+    "name": "or. Mărculești",
+    "type": "oras",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4510000",
+    "name": "Alexeevca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4511000",
+    "name": "Băhrinești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4512000",
+    "name": "Cașunca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4514000",
+    "name": "Cernița",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4515000",
+    "name": "Ciripcău",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4516000",
+    "name": "Ciutulești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4517000",
+    "name": "Coșernița",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4518000",
+    "name": "Cuhureștii de Jos",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4519000",
+    "name": "Cuhureștii de Sus",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4520000",
+    "name": "Cunicea",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4521000",
+    "name": "Domulgeni",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4522000",
+    "name": "Frumușica",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4523000",
+    "name": "Ghindești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4524000",
+    "name": "Gura Camencii",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4525000",
+    "name": "Gura Căinarului",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4526000",
+    "name": "Iliciovca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4527000",
+    "name": "Izvoare",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4528000",
+    "name": "Japca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4529000",
+    "name": "Lunga",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4530000",
+    "name": "Mărculești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4531000",
+    "name": "Năpadova",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4532000",
+    "name": "Nicolaevca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4534000",
+    "name": "Prajila",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4535000",
+    "name": "Prodănești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4536000",
+    "name": "Putinești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4537000",
+    "name": "Rădulenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4538000",
+    "name": "Roșietici",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4539000",
+    "name": "Sănătăuca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4540000",
+    "name": "Sevirova",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4541000",
+    "name": "Ștefănești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4542000",
+    "name": "Temeleuți",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4543000",
+    "name": "Tîrgul-Vertiujeni",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4544000",
+    "name": "Trifănești",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4545000",
+    "name": "Vărvăreuca",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4546000",
+    "name": "Văscăuți",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4547000",
+    "name": "Vertiujeni",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4548000",
+    "name": "Zăluceni",
+    "type": "localitate",
+    "parent_cuatm": "4500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4800000",
+    "name": "Raionul Glodeni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 754.1778
+  },
+  {
+    "cuatm": "4801000",
+    "name": "or. Glodeni",
+    "type": "oras",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4810000",
+    "name": "Balatina",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4811000",
+    "name": "Cajba",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4812000",
+    "name": "Camenca",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4813000",
+    "name": "Ciuciulea",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4814000",
+    "name": "Cobani",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4815000",
+    "name": "Cuhnești",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4816000",
+    "name": "Danu",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4817000",
+    "name": "Dușmani",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4818000",
+    "name": "Fundurii Noi",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4819000",
+    "name": "Fundurii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4820000",
+    "name": "Hîjdieni",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4821000",
+    "name": "Iabloana",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4822000",
+    "name": "Limbenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4823000",
+    "name": "Limbenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4824000",
+    "name": "Petrunea",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4825000",
+    "name": "Sturzovca",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4826000",
+    "name": "Ustia",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "4827000",
+    "name": "Viișoara",
+    "type": "localitate",
+    "parent_cuatm": "4800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6200000",
+    "name": "Raionul Ocnița",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 598.7112
+  },
+  {
+    "cuatm": "6201000",
+    "name": "or. Ocnița",
+    "type": "oras",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6202000",
+    "name": "or. Frunză",
+    "type": "oras",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6203000",
+    "name": "or. Otaci",
+    "type": "oras",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6210000",
+    "name": "Bîrlădeni",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6211000",
+    "name": "Bîrnova",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6212000",
+    "name": "Calarașovca",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6213000",
+    "name": "Clocușna",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6214000",
+    "name": "Corestăuți",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6215000",
+    "name": "Dîngeni",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6216000",
+    "name": "Gîrbova",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6217000",
+    "name": "Grinăuți-Moldova",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6218000",
+    "name": "Hădărăuți",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6219000",
+    "name": "Lencăuți",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6220000",
+    "name": "Lipnic",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6221000",
+    "name": "Mereșeuca",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6222000",
+    "name": "Mihălășeni",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6223000",
+    "name": "Naslavcea",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6224000",
+    "name": "Ocnița",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6225000",
+    "name": "Sauca",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6226000",
+    "name": "Unguri",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6227000",
+    "name": "Vălcineț",
+    "type": "localitate",
+    "parent_cuatm": "6200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7100000",
+    "name": "Raionul Rîșcani",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 936.0292
+  },
+  {
+    "cuatm": "7101000",
+    "name": "or. Rîșcani",
+    "type": "oras",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7102000",
+    "name": "or. Costești",
+    "type": "oras",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7110000",
+    "name": "Alexăndrești",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7111000",
+    "name": "Aluniș",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7112000",
+    "name": "Borosenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7113000",
+    "name": "Braniște",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7114000",
+    "name": "Corlăteni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7115000",
+    "name": "Duruitoarea Nouă",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7116000",
+    "name": "Gălășeni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7117000",
+    "name": "Grinăuți",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7118000",
+    "name": "Hiliuți",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7119000",
+    "name": "Horodiște",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7120000",
+    "name": "Malinovscoe",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7121000",
+    "name": "Mihăileni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7122000",
+    "name": "Nihoreni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7123000",
+    "name": "Petrușeni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7125000",
+    "name": "Pîrjota",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7126000",
+    "name": "Pociumbăuți",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7127000",
+    "name": "Pociumbeni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7128000",
+    "name": "Răcăria",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7130000",
+    "name": "Recea",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7131000",
+    "name": "Singureni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7132000",
+    "name": "Sturzeni",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7133000",
+    "name": "Șaptebani",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7133100",
+    "name": "Șumna",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7134000",
+    "name": "Vasileuți",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7135000",
+    "name": "Văratic",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7136000",
+    "name": "Zăicani",
+    "type": "localitate",
+    "parent_cuatm": "7100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7400000",
+    "name": "Raionul Sîngerei",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1033.7053
+  },
+  {
+    "cuatm": "7401000",
+    "name": "or. Sîngerei",
+    "type": "oras",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7402000",
+    "name": "or. Biruinta",
+    "type": "oras",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7410000",
+    "name": "Alexăndreni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7411000",
+    "name": "Bălășești",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7412000",
+    "name": "Bilicenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7413000",
+    "name": "Bilicenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7414000",
+    "name": "Bursuceni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7415000",
+    "name": "Chișcăreni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7416000",
+    "name": "Ciuciuieni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7417000",
+    "name": "Copăceni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7418000",
+    "name": "Coșcodeni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7419000",
+    "name": "Cotiujenii Mici",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7420000",
+    "name": "Cubolta",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7421000",
+    "name": "Dobrogea Veche",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7422000",
+    "name": "Drăgănești",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7423000",
+    "name": "Dumbrăvița",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7424000",
+    "name": "Grigorăuca",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7425000",
+    "name": "Heciul Nou",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7426000",
+    "name": "Iezărenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7427000",
+    "name": "Izvoare",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7428000",
+    "name": "Pepeni",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7429000",
+    "name": "Prepelița",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7430000",
+    "name": "Rădoaia",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7431000",
+    "name": "Tăura Veche",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7432000",
+    "name": "Sîngereii Noi",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7433000",
+    "name": "Țambula",
+    "type": "localitate",
+    "parent_cuatm": "7400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7800000",
+    "name": "Raionul Soroca",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1040.4483
+  },
+  {
+    "cuatm": "7801000",
+    "name": "or. Soroca",
+    "type": "oras",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7810000",
+    "name": "Bădiceni",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7811000",
+    "name": "Băxani",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7812000",
+    "name": "Bulboci",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7813000",
+    "name": "Căinarii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7814000",
+    "name": "Cosăuți",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7815000",
+    "name": "Cremenciug",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7816000",
+    "name": "Dărcăuți",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7817000",
+    "name": "Dubna",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7818000",
+    "name": "Egoreni",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7819000",
+    "name": "Holoșnița",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7820000",
+    "name": "Hristici",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7821000",
+    "name": "Iarova",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7821100",
+    "name": "Nimereuca",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7822000",
+    "name": "Oclanda",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7823000",
+    "name": "Ocolina",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7824000",
+    "name": "Parcani",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7825000",
+    "name": "Pîrlița",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7826000",
+    "name": "Racovăț",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7827000",
+    "name": "Redi-Cereșnovăț",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7828000",
+    "name": "Regina Maria",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7829000",
+    "name": "Rublenița",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7830000",
+    "name": "Rudi",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7831000",
+    "name": "Schineni",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7832000",
+    "name": "Stoicani",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7833000",
+    "name": "Șeptelici",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7834000",
+    "name": "Șolcani",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7835000",
+    "name": "Tătărăuca Veche",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7836000",
+    "name": "Trifăuți",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7837000",
+    "name": "Vasilcău",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7838000",
+    "name": "Vădeni",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7839000",
+    "name": "Vărăncău",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7840000",
+    "name": "Visoca",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7841000",
+    "name": "Volovița",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "7842000",
+    "name": "Zastînca",
+    "type": "localitate",
+    "parent_cuatm": "7800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1000000",
+    "name": "Raionul Anenii Noi",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 887.6186
+  },
+  {
+    "cuatm": "1001000",
+    "name": "or. Anenii Noi",
+    "type": "oras",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1010000",
+    "name": "Botnărești",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1011000",
+    "name": "Bulboaca",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1012000",
+    "name": "Calfa",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1013000",
+    "name": "Chetrosu",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1014000",
+    "name": "Chirca",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1015000",
+    "name": "Ciobanovca",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1016000",
+    "name": "Cobusca Nouă",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1017000",
+    "name": "Cobusca Veche",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1018000",
+    "name": "Delacău",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1019000",
+    "name": "Floreni",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1020000",
+    "name": "Geamăna",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1021000",
+    "name": "Gura Bîcului",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1022000",
+    "name": "Hîrbovăț",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1023000",
+    "name": "Maximovca",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1024000",
+    "name": "Mereni",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1025000",
+    "name": "Merenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1026000",
+    "name": "Ochiul Roș",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1027000",
+    "name": "Puhăceni",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1028000",
+    "name": "Roșcani",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1029000",
+    "name": "Speia",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1030000",
+    "name": "Șerpeni",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1031000",
+    "name": "Telița",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1032000",
+    "name": "Țînțăreni",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1033000",
+    "name": "Varnița",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1034000",
+    "name": "Zolotievca",
+    "type": "localitate",
+    "parent_cuatm": "1000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2500000",
+    "name": "Raionul Călărași",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 753.5451
+  },
+  {
+    "cuatm": "2501000",
+    "name": "or. Călărași",
+    "type": "oras",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2510000",
+    "name": "Bahmut",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2511000",
+    "name": "Bravicea",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2512000",
+    "name": "Buda",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2513000",
+    "name": "Căbăiești",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2514000",
+    "name": "Dereneu",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2515000",
+    "name": "Frumoasa",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2516000",
+    "name": "Hirova",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2517000",
+    "name": "Hîrjauca",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2518000",
+    "name": "Hoginești",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2519000",
+    "name": "Horodiște",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2520000",
+    "name": "Meleșeni",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2521000",
+    "name": "Nișcani",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2522000",
+    "name": "Onișcani",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2523000",
+    "name": "Păulești",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2523100",
+    "name": "Peticeni",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2524000",
+    "name": "Pitușca",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2525000",
+    "name": "Pîrjolteni",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2526000",
+    "name": "Răciula",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2527000",
+    "name": "Rădeni",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2528000",
+    "name": "Sadova",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2529000",
+    "name": "Săseni",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2530000",
+    "name": "Sipoteni",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2531000",
+    "name": "Temeleuți",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2532000",
+    "name": "Tuzara",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2534000",
+    "name": "Țibirica",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2535000",
+    "name": "Vălcineț",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2536000",
+    "name": "Vărzăreștii Noi",
+    "type": "localitate",
+    "parent_cuatm": "2500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3100000",
+    "name": "Raionul Criuleni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 687.9465
+  },
+  {
+    "cuatm": "3101000",
+    "name": "or. Criuleni",
+    "type": "oras",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3110000",
+    "name": "Bălăbănești",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3111000",
+    "name": "Bălțata",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3112000",
+    "name": "Boșcana",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3113000",
+    "name": "Cimișeni",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3114000",
+    "name": "Corjova",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3115000",
+    "name": "Coșernița",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3116000",
+    "name": "Cruglic",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3117000",
+    "name": "Dolinnoe",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3118000",
+    "name": "Drăsliceni",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3119000",
+    "name": "Dubăsarii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3120000",
+    "name": "Hîrtopul Mare",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3121000",
+    "name": "Hrușova",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3122000",
+    "name": "Ișnovăț",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3123000",
+    "name": "Izbiște",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3124000",
+    "name": "Jevreni",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3125000",
+    "name": "Mașcăuți",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3126000",
+    "name": "Măgdăcești",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3127000",
+    "name": "Miclești",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3128000",
+    "name": "Onițcani",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3129000",
+    "name": "Pașcani",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3129100",
+    "name": "Răculești",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3130000",
+    "name": "Rîșcova",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3131000",
+    "name": "Slobozia-Dușca",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3132000",
+    "name": "Zăicana",
+    "type": "localitate",
+    "parent_cuatm": "3100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3800000",
+    "name": "Raionul Dubăsari",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 309.2242
+  },
+  {
+    "cuatm": "3810000",
+    "name": "Cocieri",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3812000",
+    "name": "Coșnița",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3813000",
+    "name": "Doroțcaia",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3814000",
+    "name": "Holercani",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3815000",
+    "name": "Marcăuți",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3816000",
+    "name": "Molovata",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3817000",
+    "name": "Molovata Nouă",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3818000",
+    "name": "Oxentea",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3819000",
+    "name": "Pîrîta",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "3820000",
+    "name": "Ustia",
+    "type": "localitate",
+    "parent_cuatm": "3800000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5300000",
+    "name": "Raionul Hîncești",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1472.1347
+  },
+  {
+    "cuatm": "5301000",
+    "name": "or. Hîncești",
+    "type": "oras",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5310000",
+    "name": "Bălceana",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5311000",
+    "name": "Bobeica",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5312000",
+    "name": "Boghiceni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5313000",
+    "name": "Bozieni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5314000",
+    "name": "Bujor",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5315000",
+    "name": "Buțeni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5316000",
+    "name": "Caracui",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5317000",
+    "name": "Călmățui",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5318000",
+    "name": "Cărpineni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5319000",
+    "name": "Cățeleni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5320000",
+    "name": "Cioara",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5321000",
+    "name": "Ciuciuleni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5322000",
+    "name": "Cotul Morii",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5323000",
+    "name": "Crasnoarmeiscoe",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5324000",
+    "name": "Dancu",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5325000",
+    "name": "Drăgușenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5326000",
+    "name": "Fîrlădeni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5327000",
+    "name": "Fundul Galbenei",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5328000",
+    "name": "Ivanovca",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5329000",
+    "name": "Lăpușna",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5330000",
+    "name": "Leușeni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5331000",
+    "name": "Logănești",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5332000",
+    "name": "Mereșeni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5333000",
+    "name": "Mingir",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5334000",
+    "name": "Mirești",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5335000",
+    "name": "Negrea",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5336000",
+    "name": "Nemțeni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5337000",
+    "name": "Obileni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5338000",
+    "name": "Onești",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5339000",
+    "name": "Pașcani",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5340000",
+    "name": "Pervomaiscoe",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5341000",
+    "name": "Pogănești",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5342000",
+    "name": "Sărata-Galbenă",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5343000",
+    "name": "Secăreni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5344000",
+    "name": "Sofia",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5345000",
+    "name": "Stolniceni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5346000",
+    "name": "Șipoteni",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5347000",
+    "name": "Voinescu",
+    "type": "localitate",
+    "parent_cuatm": "5300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5500000",
+    "name": "Raionul Ialoveni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 783.4857
+  },
+  {
+    "cuatm": "5501000",
+    "name": "or. Ialoveni",
+    "type": "oras",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5510000",
+    "name": "Bardar",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5511000",
+    "name": "Cărbuna",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5512000",
+    "name": "Cigîrleni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5513000",
+    "name": "Costești",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5514000",
+    "name": "Gangura",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5515000",
+    "name": "Dănceni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5516000",
+    "name": "Hansca",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5517000",
+    "name": "Horești",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5518000",
+    "name": "Horodca",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5519000",
+    "name": "Malcoci",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5520000",
+    "name": "Mileștii Mici",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5521000",
+    "name": "Molești",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5522000",
+    "name": "Nimoreni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5523000",
+    "name": "Pojăreni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5524000",
+    "name": "Puhoi",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5525000",
+    "name": "Răzeni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5526000",
+    "name": "Ruseștii Noi",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5527000",
+    "name": "Sociteni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5528000",
+    "name": "Suruceni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5529000",
+    "name": "Țipala",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5530000",
+    "name": "Ulmu",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5531000",
+    "name": "Văratic",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5532000",
+    "name": "Văsieni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5533000",
+    "name": "Zîmbreni",
+    "type": "localitate",
+    "parent_cuatm": "5500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6000000",
+    "name": "Raionul Nisporeni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 629.0161
+  },
+  {
+    "cuatm": "6001000",
+    "name": "or. Nisporeni",
+    "type": "oras",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6010000",
+    "name": "Bălănești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6011000",
+    "name": "Bălăurești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6012000",
+    "name": "Bărboieni",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6013000",
+    "name": "Boldurești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6014000",
+    "name": "Bolțun",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6015000",
+    "name": "Brătuleni",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6016000",
+    "name": "Bursuc",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6017000",
+    "name": "Călimănești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6018000",
+    "name": "Ciorești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6019000",
+    "name": "Ciutești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6020000",
+    "name": "Cristești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6021000",
+    "name": "Grozești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6022000",
+    "name": "Iurceni",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6023000",
+    "name": "Marinici",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6024000",
+    "name": "Milești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6025000",
+    "name": "Seliște",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6026000",
+    "name": "Soltănești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6027000",
+    "name": "Șișcani",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6028000",
+    "name": "Valea-Trestieni",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6029000",
+    "name": "Vărzărești",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6030000",
+    "name": "Vînători",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6031000",
+    "name": "Zberoaia",
+    "type": "localitate",
+    "parent_cuatm": "6000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6400000",
+    "name": "Raionul Orhei",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1228.3137
+  },
+  {
+    "cuatm": "6401000",
+    "name": "or. Orhei",
+    "type": "oras",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6410000",
+    "name": "Berezlogi",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6411000",
+    "name": "Biești",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6412000",
+    "name": "Bolohan",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6413000",
+    "name": "Brăviceni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6414000",
+    "name": "Bulăiești",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6415000",
+    "name": "Chiperceni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6416000",
+    "name": "Ciocîlteni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6417000",
+    "name": "Clișova",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6418000",
+    "name": "Crihana",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6419000",
+    "name": "Cucuruzeni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6420000",
+    "name": "Donici",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6421000",
+    "name": "Ghetlova",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6422000",
+    "name": "Isacova",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6423000",
+    "name": "Ivancea",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6424000",
+    "name": "Jora de Mijloc",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6425000",
+    "name": "Mălăiești",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6426000",
+    "name": "Mitoc",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6426100",
+    "name": "Mîrzești",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6427000",
+    "name": "Morozeni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6428000",
+    "name": "Neculăieuca",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6429000",
+    "name": "Pelivan",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6430000",
+    "name": "Peresecina",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6431000",
+    "name": "Piatra",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6432000",
+    "name": "Podgoreni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6432100",
+    "name": "Pohorniceni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6433000",
+    "name": "Pohrebeni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6434000",
+    "name": "Puțintei",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6435000",
+    "name": "Sămănanca",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6436000",
+    "name": "Seliște",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6437000",
+    "name": "Step-Soci",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6438000",
+    "name": "Susleni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6439000",
+    "name": "Teleșeu",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6440000",
+    "name": "Trebujeni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6441000",
+    "name": "Vatici",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6442000",
+    "name": "Vîșcăuți",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6443000",
+    "name": "Zahoreni",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6444000",
+    "name": "Zorile",
+    "type": "localitate",
+    "parent_cuatm": "6400000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6700000",
+    "name": "Raionul Rezina",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 621.7947
+  },
+  {
+    "cuatm": "6701000",
+    "name": "or. Rezina",
+    "type": "oras",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6710000",
+    "name": "Bușăuca",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6711000",
+    "name": "Cinișeuți",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6712000",
+    "name": "Cogîlniceni",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6713000",
+    "name": "Cuizăuca",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6714000",
+    "name": "Echimăuți",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6715000",
+    "name": "Ghiduleni",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6716000",
+    "name": "Gordinești",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6717000",
+    "name": "Horodiște",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6718000",
+    "name": "Ignăței",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6719000",
+    "name": "Lalova",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6720000",
+    "name": "Lipceni",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6721000",
+    "name": "Mateuți",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6722000",
+    "name": "Meșeni",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6723000",
+    "name": "Mincenii de Jos",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6724000",
+    "name": "Otac",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6725000",
+    "name": "Păpăuți",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6726000",
+    "name": "Peciște",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6726100",
+    "name": "Pereni",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6727000",
+    "name": "Pripiceni-Răzeși",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6728000",
+    "name": "Saharna Nouă",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6729000",
+    "name": "Sîrcova",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6730000",
+    "name": "Solonceni",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6731000",
+    "name": "Trifești",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "6732000",
+    "name": "Țareuca",
+    "type": "localitate",
+    "parent_cuatm": "6700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8000000",
+    "name": "Raionul Strășeni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 729.1188
+  },
+  {
+    "cuatm": "8001000",
+    "name": "or. Strășeni",
+    "type": "oras",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8002000",
+    "name": "or. Bucovăț",
+    "type": "oras",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8010000",
+    "name": "Căpriana",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8011000",
+    "name": "Chirianca",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8012000",
+    "name": "Codreanca",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8013000",
+    "name": "Cojușna",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8014000",
+    "name": "Dolna",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8015000",
+    "name": "Gălești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8016000",
+    "name": "Ghelăuza",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8017000",
+    "name": "Greblești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8018000",
+    "name": "Lozova",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8019000",
+    "name": "Micăuți",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8020000",
+    "name": "Micleușeni",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8021000",
+    "name": "Negrești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8022000",
+    "name": "Onești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8023000",
+    "name": "Pănășești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8024000",
+    "name": "Rădeni",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8025000",
+    "name": "Recea",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8026000",
+    "name": "Romănești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8027000",
+    "name": "Roșcani",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8028000",
+    "name": "Scoreni",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8029000",
+    "name": "Sireți",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8030000",
+    "name": "Tătărești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8031000",
+    "name": "Țigănești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8032000",
+    "name": "Voinova",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8033000",
+    "name": "Vorniceni",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8034000",
+    "name": "Zubrești",
+    "type": "localitate",
+    "parent_cuatm": "8000000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8300000",
+    "name": "Raionul Șoldănești",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 598.3667
+  },
+  {
+    "cuatm": "8301000",
+    "name": "or. Șoldănești",
+    "type": "oras",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8310000",
+    "name": "Alcedar",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8311000",
+    "name": "Chipeșca",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8312000",
+    "name": "Climăuții de Jos",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8313000",
+    "name": "Cobîlea",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8314000",
+    "name": "Cotiujenii Mari",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8315000",
+    "name": "Cușmirca",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8316000",
+    "name": "Dobrușa",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8317000",
+    "name": "Fuzăuca",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8318000",
+    "name": "Găuzeni",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8319000",
+    "name": "Glinjeni",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8320000",
+    "name": "Mihuleni",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8321000",
+    "name": "Olișcani",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8322000",
+    "name": "Parcani",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8323000",
+    "name": "Pohoarna",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8324000",
+    "name": "Poiana",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8325000",
+    "name": "Răspopeni",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8326000",
+    "name": "Rogojeni",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8327000",
+    "name": "Salcia",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8328000",
+    "name": "Sămășcani",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8329000",
+    "name": "Șestaci",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8330000",
+    "name": "Șipca",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8331000",
+    "name": "Vadul-Rașcov",
+    "type": "localitate",
+    "parent_cuatm": "8300000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8900000",
+    "name": "Raionul Telenești",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 848.6171
+  },
+  {
+    "cuatm": "8901000",
+    "name": "or. Telenești",
+    "type": "oras",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8910000",
+    "name": "Bănești",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8911000",
+    "name": "Bogzești",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8912000",
+    "name": "Brînzenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8913000",
+    "name": "Budăi",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8914000",
+    "name": "Căzănești",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8915000",
+    "name": "Chiștelnița",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8916000",
+    "name": "Chițcanii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8916100",
+    "name": "Ciulucani",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8917000",
+    "name": "Cîșla",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8918000",
+    "name": "Codrul Nou",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8919000",
+    "name": "Coropceni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8920000",
+    "name": "Crăsnășeni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8921000",
+    "name": "Ghiliceni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8922000",
+    "name": "Hirișeni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8923000",
+    "name": "Inești",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8924000",
+    "name": "Leușeni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8925000",
+    "name": "Mîndrești",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8926000",
+    "name": "Negureni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8927000",
+    "name": "Nucăreni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8928000",
+    "name": "Ordășei",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8929000",
+    "name": "Pistruieni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8930000",
+    "name": "Ratuș",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8931000",
+    "name": "Sărătenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8932000",
+    "name": "Scorțeni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8933000",
+    "name": "Suhuluceni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8934000",
+    "name": "Tîrșiței",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8935000",
+    "name": "Țînțăreni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8936000",
+    "name": "Văsieni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8937000",
+    "name": "Verejeni",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8938000",
+    "name": "Zgărdești",
+    "type": "localitate",
+    "parent_cuatm": "8900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9200000",
+    "name": "Raionul Ungheni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1082.6214
+  },
+  {
+    "cuatm": "9201000",
+    "name": "or. Ungheni",
+    "type": "oras",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9202000",
+    "name": "or. Cornești",
+    "type": "oras",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9210000",
+    "name": "Agronomovca",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9211000",
+    "name": "Alexeevca",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9212000",
+    "name": "Boghenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9213000",
+    "name": "Buciumeni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9214000",
+    "name": "Bumbăta",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9215000",
+    "name": "Bușila",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9216000",
+    "name": "Cetireni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9217000",
+    "name": "Chirileni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9218000",
+    "name": "Cioropcani",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9219000",
+    "name": "Condrătești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9220000",
+    "name": "Cornești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9221000",
+    "name": "Cornova",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9222000",
+    "name": "Costuleni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9223000",
+    "name": "Florițoaia Veche",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9224000",
+    "name": "Hîrcești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9225000",
+    "name": "Măcărești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9226000",
+    "name": "Măgurele",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9227000",
+    "name": "Mănoilești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9228000",
+    "name": "Morenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9229000",
+    "name": "Năpădeni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9230000",
+    "name": "Negurenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9231000",
+    "name": "Petrești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9232000",
+    "name": "Pîrlița",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9233000",
+    "name": "Rădenii Vechi",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9234000",
+    "name": "Sculeni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9235000",
+    "name": "Sinești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9236000",
+    "name": "Teșcureni",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9237000",
+    "name": "Todirești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9238000",
+    "name": "Unțești",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9239000",
+    "name": "Valea Mare",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9240000",
+    "name": "Zagarancea",
+    "type": "localitate",
+    "parent_cuatm": "9200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1200000",
+    "name": "Raionul Basarabeasca",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 294.5398
+  },
+  {
+    "cuatm": "1201000",
+    "name": "or. Basarabeasca",
+    "type": "oras",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1210000",
+    "name": "Abaclia",
+    "type": "localitate",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1211000",
+    "name": "Bașcalia",
+    "type": "localitate",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1212000",
+    "name": "Carabetovca",
+    "type": "localitate",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1213000",
+    "name": "Iordanovca",
+    "type": "localitate",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1214000",
+    "name": "Iserlia",
+    "type": "localitate",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1215000",
+    "name": "Sadaclia",
+    "type": "localitate",
+    "parent_cuatm": "1200000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1700000",
+    "name": "Raionul Cahul",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1545.2915
+  },
+  {
+    "cuatm": "1701000",
+    "name": "or. Cahul",
+    "type": "oras",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1710000",
+    "name": "Alexanderfeld",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1711000",
+    "name": "Alexandru Ioan Cuza",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1712000",
+    "name": "Andrușul de Jos",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1713000",
+    "name": "Andrușul de Sus",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1714000",
+    "name": "Badicul Moldovenesc",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1715000",
+    "name": "Baurci-Moldoveni",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1715100",
+    "name": "Borceag",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1715200",
+    "name": "Brînza",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1716000",
+    "name": "Bucuria",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1717000",
+    "name": "Burlacu",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1718000",
+    "name": "Burlăceni",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1720000",
+    "name": "Chioselia Mare",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1721000",
+    "name": "Cîșlița-Prut",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1722000",
+    "name": "Colibași",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1723000",
+    "name": "Crihana Veche",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1724000",
+    "name": "Cucoara",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1725000",
+    "name": "Doina",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1726000",
+    "name": "Găvănoasa",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1727000",
+    "name": "Giurgiulești",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1728000",
+    "name": "Huluboaia",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1729000",
+    "name": "Iujnoe",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1730000",
+    "name": "Larga Nouă",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1731000",
+    "name": "Lebedenco",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1732000",
+    "name": "Lopățica",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1733000",
+    "name": "Lucești",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1734000",
+    "name": "Manta",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1735000",
+    "name": "Moscovei",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1736000",
+    "name": "Pelinei",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1737000",
+    "name": "Roșu",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1738000",
+    "name": "Slobozia Mare",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1739000",
+    "name": "Taraclia de Salcie",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1740000",
+    "name": "Tartaul de Salcie",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1741000",
+    "name": "Tătărești",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1742000",
+    "name": "Vadul lui Isac",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1743000",
+    "name": "Văleni",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "1744000",
+    "name": "Zîrnești",
+    "type": "localitate",
+    "parent_cuatm": "1700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2100000",
+    "name": "Raionul Cantemir",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 868.7208
+  },
+  {
+    "cuatm": "2101000",
+    "name": "or. Cantemir",
+    "type": "oras",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2110000",
+    "name": "Antonești",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2111000",
+    "name": "Baimaclia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2112000",
+    "name": "Cania",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2113000",
+    "name": "Capaclia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2114000",
+    "name": "Chioselia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2115000",
+    "name": "Ciobalaccia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2116000",
+    "name": "Cîietu",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2117000",
+    "name": "Cîrpești",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2118000",
+    "name": "Cîșla",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2119000",
+    "name": "Cociulia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2120000",
+    "name": "Coștangalia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2122000",
+    "name": "Enichioi",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2123000",
+    "name": "Gotești",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2124000",
+    "name": "Haragîș",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2125000",
+    "name": "Lărguța",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2126000",
+    "name": "Lingura",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2127000",
+    "name": "Pleșeni",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2128000",
+    "name": "Plopi",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2129000",
+    "name": "Porumbești",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2130000",
+    "name": "Sadîc",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2131000",
+    "name": "Stoianovca",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2132000",
+    "name": "Șamalia",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2133000",
+    "name": "Tartaul",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2134000",
+    "name": "Toceni",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2135000",
+    "name": "Țiganca",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2136000",
+    "name": "Vișniovca",
+    "type": "localitate",
+    "parent_cuatm": "2100000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2700000",
+    "name": "Raionul Căușeni",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1185.1578
+  },
+  {
+    "cuatm": "2701000",
+    "name": "or. Căușeni",
+    "type": "oras",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2702000",
+    "name": "or. Căinari",
+    "type": "oras",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2710000",
+    "name": "Baccealia",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2711000",
+    "name": "Baimaclia",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2712000",
+    "name": "Chircăiești",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2713000",
+    "name": "Chircăieștii Noi",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2715000",
+    "name": "Ciuflești",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2716000",
+    "name": "Cîrnățeni",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2717000",
+    "name": "Cîrnățenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2718000",
+    "name": "Copanca",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2719000",
+    "name": "Coșcalia",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2721000",
+    "name": "Fîrlădeni",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2723000",
+    "name": "Grădinița",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2724000",
+    "name": "Grigorievca",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2725000",
+    "name": "Hagimus",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2726000",
+    "name": "Opaci",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2727000",
+    "name": "Pervomaisc",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2728000",
+    "name": "Plop-Știubei",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2729000",
+    "name": "Săiți",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2730000",
+    "name": "Sălcuța",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2731000",
+    "name": "Taraclia",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2732000",
+    "name": "Tănătari",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2733000",
+    "name": "Tănătarii Noi",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2734000",
+    "name": "Tocuz",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2735000",
+    "name": "Ucrainca",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2736000",
+    "name": "Ursoaia",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2737000",
+    "name": "Zaim",
+    "type": "localitate",
+    "parent_cuatm": "2700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2900000",
+    "name": "Raionul Cimișlia",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 923.6997
+  },
+  {
+    "cuatm": "2901000",
+    "name": "or. Cimișlia",
+    "type": "oras",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2910000",
+    "name": "Albina",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2911000",
+    "name": "Batîr",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2912000",
+    "name": "Cenac",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2913000",
+    "name": "Ciucur-Mingir",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2914000",
+    "name": "Codreni",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2915000",
+    "name": "Ecaterinovca",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2916000",
+    "name": "Gradiște",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2917000",
+    "name": "Gura Galbenei",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2918000",
+    "name": "Hîrtop",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2919000",
+    "name": "Ialpujeni",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2920000",
+    "name": "Ivanovca Nouă",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2921000",
+    "name": "Javgur",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2922000",
+    "name": "Lipoveni",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2923000",
+    "name": "Mihailovca",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2924000",
+    "name": "Porumbrei",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2925000",
+    "name": "Sagaidac",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2926000",
+    "name": "Satul Nou",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2927000",
+    "name": "Selemet",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2928000",
+    "name": "Suric",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2929000",
+    "name": "Topala",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2930000",
+    "name": "Troițcoe",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "2931000",
+    "name": "Valea Perjei",
+    "type": "localitate",
+    "parent_cuatm": "2900000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5700000",
+    "name": "Raionul Leova",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 764.604
+  },
+  {
+    "cuatm": "5701000",
+    "name": "or. Leova",
+    "type": "oras",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5702000",
+    "name": "or. Iargara",
+    "type": "oras",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5710000",
+    "name": "Băiuș",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5711000",
+    "name": "Beștemac",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5712000",
+    "name": "Borogani",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5713000",
+    "name": "Cazangic",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5714000",
+    "name": "Ceadîr",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5715000",
+    "name": "Cneazevca",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5716000",
+    "name": "Colibabovca",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5717000",
+    "name": "Covurlui",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5718000",
+    "name": "Cupcui",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5719000",
+    "name": "Filipeni",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5720000",
+    "name": "Hănăsenii Noi",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5721000",
+    "name": "Orac",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5722000",
+    "name": "Romanovca",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5723000",
+    "name": "Sărata Nouă",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5724000",
+    "name": "Sărata-Răzeși",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5725000",
+    "name": "Sărăteni",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5726000",
+    "name": "Sărățica Nouă",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5727000",
+    "name": "Sîrma",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5728000",
+    "name": "Tigheci",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5729000",
+    "name": "Tochile-Răducani",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5730000",
+    "name": "Tomai",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5731000",
+    "name": "Tomaiul Nou",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "5732000",
+    "name": "Vozneseni",
+    "type": "localitate",
+    "parent_cuatm": "5700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8500000",
+    "name": "Raionul Ștefan Vodă",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 998.3809
+  },
+  {
+    "cuatm": "8501000",
+    "name": "or. Ștefan Vodă",
+    "type": "oras",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8510000",
+    "name": "Alava",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8511000",
+    "name": "Antonești",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8512000",
+    "name": "Brezoaia",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8513000",
+    "name": "Carahasani",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8514000",
+    "name": "Căplani",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8515000",
+    "name": "Cioburciu",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8516000",
+    "name": "Copceac",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8517000",
+    "name": "Crocmaz",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8518000",
+    "name": "Ermoclia",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8519000",
+    "name": "Feștelița",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8520000",
+    "name": "Marianca de Jos",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8521000",
+    "name": "Olănești",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8522000",
+    "name": "Palanca",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8523000",
+    "name": "Popeasca",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8524000",
+    "name": "Purcari",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8525000",
+    "name": "Răscăieți",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8526000",
+    "name": "Semionovca",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8527000",
+    "name": "Slobozia",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8528000",
+    "name": "Ștefănești",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8529000",
+    "name": "Talmaza",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8530000",
+    "name": "Tudora",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8531000",
+    "name": "Volintiri",
+    "type": "localitate",
+    "parent_cuatm": "8500000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8700000",
+    "name": "Raionul Taraclia",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 673.927
+  },
+  {
+    "cuatm": "8701000",
+    "name": "or. Taraclia",
+    "type": "oras",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8702000",
+    "name": "or. Tvardița",
+    "type": "oras",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8710000",
+    "name": "Albota de Jos",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8711000",
+    "name": "Albota de Sus",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8712000",
+    "name": "Aluatu",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8713000",
+    "name": "Balabanu",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8715000",
+    "name": "Budăi",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8716000",
+    "name": "Cairaclia",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8717000",
+    "name": "Cealîc",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8718000",
+    "name": "Corten",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8719000",
+    "name": "Musaitu",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8720000",
+    "name": "Novosiolovca",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8720100",
+    "name": "Salcia",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8722000",
+    "name": "Valea Perjei",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "8723000",
+    "name": "Vinogradovca",
+    "type": "localitate",
+    "parent_cuatm": "8700000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9600000",
+    "name": "UTA Găgăuzia",
+    "type": "raion",
+    "parent_cuatm": null,
+    "area_km2": 1848.455
+  },
+  {
+    "cuatm": "9601000",
+    "name": "or. Comrat",
+    "type": "oras",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9602000",
+    "name": "or. Ceadîr-Lunga",
+    "type": "oras",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9603000",
+    "name": "or. Vulcănești",
+    "type": "oras",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9610000",
+    "name": "Avdarma",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9611000",
+    "name": "Baurci",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9612000",
+    "name": "Beșalma",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9613000",
+    "name": "Beșghioz",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9614000",
+    "name": "Bugeac",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9615000",
+    "name": "Carbalia",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9616000",
+    "name": "Cazaclia",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9616100",
+    "name": "Chioselia Rusă",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9617000",
+    "name": "Chiriet-Lunga",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9618000",
+    "name": "Chirsova",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9619000",
+    "name": "Cioc-Maidan",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9620000",
+    "name": "Cișmichioi",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9622000",
+    "name": "Congaz",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9623000",
+    "name": "Congazcicul de Sus",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9624000",
+    "name": "Copceac",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9625000",
+    "name": "Cotovscoe",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9626000",
+    "name": "Dezghingea",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9627000",
+    "name": "Etulia",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9628000",
+    "name": "Ferapontievca",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9629000",
+    "name": "Gaidar",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9630000",
+    "name": "Joltai",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9631000",
+    "name": "Svetlîi",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  },
+  {
+    "cuatm": "9632000",
+    "name": "Tomai",
+    "type": "localitate",
+    "parent_cuatm": "9600000",
+    "area_km2": null
+  }
+]

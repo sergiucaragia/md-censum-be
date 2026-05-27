@@ -1,0 +1,72 @@
+[
+  {
+    "census_year": 1959,
+    "census_date": "1959-01-15",
+    "total": 2879400,
+    "urban": 633900,
+    "rural": 2245500,
+    "density": 85.44213649851632,
+    "male": null,
+    "female": null
+  },
+  {
+    "census_year": 1970,
+    "census_date": "1970-01-15",
+    "total": 3569800,
+    "urban": 1123500,
+    "rural": 2446300,
+    "density": 105.92878338278932,
+    "male": null,
+    "female": null
+  },
+  {
+    "census_year": 1979,
+    "census_date": "1979-01-17",
+    "total": 3949800,
+    "urban": 1532900,
+    "rural": 2416900,
+    "density": 117.20474777448071,
+    "male": null,
+    "female": null
+  },
+  {
+    "census_year": 1989,
+    "census_date": "1989-01-12",
+    "total": 4335400,
+    "urban": 2020100,
+    "rural": 2315300,
+    "density": 128.646884272997,
+    "male": null,
+    "female": null
+  },
+  {
+    "census_year": 2004,
+    "census_date": "2004-10-05",
+    "total": 3383300,
+    "urban": 1305600,
+    "rural": 2077700,
+    "density": 111.660066006601,
+    "male": null,
+    "female": null
+  },
+  {
+    "census_year": 2014,
+    "census_date": "2014-05-12",
+    "total": 2789205,
+    "urban": 1073552,
+    "rural": 1715653,
+    "density": 92.0529702970297,
+    "male": 1337759,
+    "female": 1451446
+  },
+  {
+    "census_year": 2024,
+    "census_date": "2024-04-08",
+    "total": 2409207,
+    "urban": 1118963,
+    "rural": 1290244,
+    "density": 79.51178217821781,
+    "male": 1137343,
+    "female": 1271864
+  }
+]
